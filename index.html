@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Math War</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+<div class="progress" id="progress"></div>
+<nav class="nav" aria-label="Sections">
+  <a class="brand" href="#top"><b>&gt;</b> AI Math War</a>
+  <div class="nav-links">
+    <a href="#highlights">Highlights</a>
+    <a href="#millennium">Millennium</a>
+    <a href="#latest">Latest news</a>
+    <a href="#race">Timeline</a>
+    <a href="#score">Score</a>
+    <a href="problems.html">All problems</a>
+    <a href="background.html">Background</a>
+  </div>
+  <a class="nav-out" href="https://ssenge.github.io/LAIF/" target="_blank" rel="noopener">LAIF ↗</a>
+</nav>
+
+<main id="top">
+<header class="hero" id="highlights">
+  <div class="wrap">
+    <div class="hero-top">
+      <p class="mono kick"><span class="live"></span>Updated daily · <span id="updated">–</span></p>
+      <p class="mono kick right" id="heroCount"></p>
+    </div>
+    <div class="hero-title">
+      <h1>The AI<br>Math War</h1>
+      <figure class="zeta-fig"><canvas id="zeta" role="img" aria-label="Animation: the Riemann zeta function on the critical line, one half plus i t, for t from 0 to 60. Each pass through the origin is a nontrivial zero."></canvas></figure>
+    </div>
+    <div class="hero-sub">
+      <p class="lede">Problems that resisted the best mathematicians for decades, some for centuries, are now being attacked by AI. What was solved, by whom, and how far each proof has really been checked.</p>
+      <dl class="tally" id="tally"></dl>
+    </div>
+  </div>
+  <div class="wall-head wrap" id="wallHead">
+    <span class="mono">Highlights · the 10/10 results</span>
+    <span class="wall-nav"><button type="button" data-wall="-1" data-target="wall" aria-label="Scroll back">←</button><button type="button" data-wall="1" data-target="wall" aria-label="Scroll forward">→</button></span>
+  </div>
+  <div class="wall" id="wall" tabindex="0" aria-label="Highlights"></div>
+  <div class="wall-head wrap strip-head">
+    <span class="mono">Latest results</span>
+    <span class="wall-nav"><a class="mono all-link" href="problems.html">All <span id="allCount"></span> problems →</a><button type="button" data-wall="-1" data-target="strip" aria-label="Scroll back">←</button><button type="button" data-wall="1" data-target="strip" aria-label="Scroll forward">→</button></span>
+  </div>
+  <div class="wall strip" id="strip" tabindex="0" aria-label="Latest results"></div>
+</header>
+
+<section id="millennium" class="sec mil-sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="mono num">★</span>
+      <h2>Millennium Prize Scoreboard</h2>
+      <a class="mono muted mil-src" href="https://en.wikipedia.org/wiki/Millennium_Prize_Problems" target="_blank" rel="noopener">7 problems named by the Clay Institute in 2000 ↗</a>
+    </div>
+    <div class="mil-score" aria-label="Millennium Prize Problems solved or claimed: AI against humans">
+      <div class="ms-side ms-ai"><span class="ms-who">AI</span><b id="milAi">–</b></div>
+      <div class="ms-vs" aria-hidden="true">:</div>
+      <div class="ms-side ms-hu"><span class="ms-who">Humans</span><b id="milHu">1</b></div>
+    </div>
+    <div class="mil-grid" id="milGrid"></div>
+  </div>
+</section>
+
+<section id="latest" class="sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="mono num">01</span>
+      <h2>Latest news</h2>
+      <span class="mono muted" id="newsMeta"></span>
+    </div>
+    <ol class="feed" id="feed"></ol>
+    <button type="button" class="link-btn" id="moreNews">Show all news</button>
+  </div>
+</section>
+
+<section id="race" class="paper">
+  <div class="wrap">
+    <div class="paper-rule"></div>
+    <h2 class="paper-title">Old problems, new solvers</h2>
+    <p class="paper-sub">How long each problem stood open, against the date an AI system cracked it, or claimed to.</p>
+    <div class="paper-ctrl">
+      <div class="legend" id="legend"></div>
+      <div class="seg paper-seg" role="group" aria-label="Time range"><button type="button" data-range="all" class="on">All claims</button><button type="button" data-range="90d">Last 3 months</button></div>
+    </div>
+    <div class="chart-scroll"><svg id="raceSvg" role="img" aria-label="Chart: years open against announcement date"></svg></div>
+    <p class="paper-src">Sources: the entries on this page, each with its own sources. Checked <span id="raceChecked"></span>.</p>
+    <table class="labtbl" id="labTbl"></table>
+  </div>
+</section>
+
+<section id="explore" class="sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="mono num">02</span>
+      <h2>Go deeper</h2>
+    </div>
+    <div class="explore">
+      <a class="xcard" href="problems.html">
+        <div class="xpic xpic-posters" id="xThumbs" aria-hidden="true"></div>
+        <span class="mono">All problems</span>
+        <b id="xProblems">Every problem on the board</b>
+        <span>Search and filter by area, lab, status and score, as posters or a compact table. Plus how far each kind of check really goes.</span>
+        <span class="xfields" id="xFields"></span>
+        <span class="go">Open the board →</span>
+      </a>
+      <a class="xcard paperish" href="background.html">
+        <div class="xpic xpic-press" aria-hidden="true">
+          <div class="clipx c1"><i>mathandai.org · 11 Sep</i>A Severe Misalignment of AI in Mathematics</div>
+          <div class="clipx c2"><i>Scientific American · 12 Dec</i>Math war erupts as OpenAI undercuts Anthropic proof claims</div>
+          <div class="clipx c3"><i>Quanta · 5 Oct</i>Is AI the End of Math As We Know It?</div>
+          <div class="clipx c4"><i>Open letter · 10 Sep</i>“AI companies are engaging in research misconduct.”</div>
+        </div>
+        <span class="mono">Background</span>
+        <b>Behind the math war</b>
+        <span>How the labs race and how AI does maths now, what mathematicians say, the Fields Medallists' protest and other critics, and where the claims are weakest.</span>
+        <span class="go">Read the background →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="score" class="sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="mono num">03</span>
+      <h2>How we score</h2>
+    </div>
+    <div class="score-grid">
+      <div class="score-intro">
+        <p class="score-lede">Every problem carries an importance score from 0 to 10: our own assessment of how much the result would matter <em>if it is correct</em>, measured against the previous best result.</p>
+        <p>The score says nothing about how well the result is checked. That is what the status stamp is for: claimed, machine-checked in Lean, experts checking, accepted. A 10 that is only claimed is still only a claim. Scores come in steps of 0.5.</p>
+        <div class="score-dist" id="scoreDist" aria-label="Problems per score"></div>
+      </div>
+      <table class="scale">
+        <thead><tr><th>Score</th><th>Meaning</th></tr></thead>
+        <tbody>
+          <tr><td>0</td><td>Routine: a reproduction, a supporting lemma or a correction</td></tr>
+          <tr><td>1</td><td>A corollary of known results, a certified known optimum, or a classical baseline that matches or beats a published claim</td></tr>
+          <tr><td>2</td><td>A tight result on a restricted class, or a narrow open question of one paper answered</td></tr>
+          <tr><td>3</td><td>A new bound or a faster algorithm for a stated open problem in a niche</td></tr>
+          <tr><td>4</td><td>A clear improvement over the best known bound or algorithm in an active area</td></tr>
+          <tr><td>5</td><td>A recognized open problem of a subfield settled</td></tr>
+          <tr><td>6–7</td><td>A well-known problem settled that was open for ten years or more, for example almost-linear-time maximum flow</td></tr>
+          <tr><td>8</td><td>A landmark of a field, for example polynomial-time quantum factoring or deterministic polynomial-time primality testing</td></tr>
+          <tr><td>9</td><td>A century-old conjecture settled</td></tr>
+          <tr><td>10</td><td>A Millennium Prize Problem solved</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="laif" class="sec laif-sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="mono num">04</span>
+      <h2>Our own project: LAIF</h2>
+    </div>
+    <p class="lede">Low hAngIng Fruits: AI agents take open questions posed in recent research papers and try to settle them. Every result states exactly what is checked (a Lean proof, a written proof or only a claim) and is rated on the same 0–10 scale used on this page.</p>
+    <div class="btns"><a class="btn solid" href="https://ssenge.github.io/LAIF/" target="_blank" rel="noopener">Results explorer ↗</a><a class="btn" href="https://github.com/ssenge/LAIF" target="_blank" rel="noopener">LAIF on GitHub ↗</a></div>
+  </div>
+</section>
+</main>
+
+<div class="scrim" id="scrim" hidden></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle" hidden>
+  <button type="button" class="close" id="mClose" aria-label="Close">×</button>
+  <div class="modal-in" id="mBody"></div>
+</div>
+
+<script src="viz.js"></script>
+<script src="labs.js"></script>
+<script src="app.js"></script>
+<script src="zeta.js"></script>
+</body>
+</html>

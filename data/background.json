@@ -1,0 +1,232 @@
+{
+ "updated": "2026-12-17",
+ "economist": {
+  "kicker": "The Economist · chart",
+  "title": "All right for sums",
+  "text": "The chart counts how many of the 100 most-studied open problems in mathematics were resolved each year since 1975. For five decades the bars barely move: about one a year, never more than four (1984 and 2008). The bar for 2026 jumps to just over 30, almost all of it AI.",
+  "data_note": "The counts come from Damon Binder's ranking of about 1,100 named problems. They include results that are only claimed or only machine-checked, not just those experts have accepted.",
+  "links": [
+   {
+    "label": "Binder: Quantifying the mathocalypse",
+    "url": "https://defensesindepth.bio/quantifying-the-mathocalypse/"
+   },
+   {
+    "label": "OfficeChai on the chart",
+    "url": "https://officechai.com/ai/ai-has-solved-more-of-maths-top-100-problems-in-2026-than-humans-did-in-the-previous-30-years-combined-economist-chart-shows/"
+   }
+  ],
+  "stats": [
+   {
+    "value": "~1",
+    "label": "per year, 1975–2025"
+   },
+   {
+    "value": "30+",
+    "label": "in 2026, nearly all AI"
+   },
+   {
+    "value": "$110",
+    "label": "compute per AI solution, by Binder's rough estimate"
+   }
+  ]
+ },
+ "voices": [
+  {
+   "quote": "We know now that the Riemann hypothesis is true",
+   "name": "Andrew Sutherland",
+   "role": "MIT · ran the independent Lean checks",
+   "url": "https://spectrum.ieee.org/riemann-ai-proof"
+  },
+  {
+   "quote": "If this fully checks out, it is clearly a historic milestone",
+   "name": "James Maynard",
+   "role": "Oxford · Fields Medallist",
+   "url": "https://www.nature.com/articles/d41586-026-03719-3"
+  },
+  {
+   "quote": "The guidelines were written for a different time.",
+   "name": "Kevin Buzzard",
+   "role": "Imperial College London · Lean pioneer",
+   "url": "https://spectrum.ieee.org/riemann-ai-proof"
+  },
+  {
+   "quote": "the indiscriminate use of powerful solution-extraction tools",
+   "name": "Terence Tao",
+   "role": "UCLA · Fields Medallist, on labs using up good problems",
+   "url": "https://decrypt.co/377818/ai-math-best-problems-terence-tao"
+  },
+  {
+   "quote": "spite has always been one of the factors that motivates people",
+   "name": "Daniel Litt",
+   "role": "University of Toronto · on the rivalry between labs",
+   "url": "https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/"
+  },
+  {
+   "quote": "human understanding is the whole point",
+   "name": "Dan Margalit",
+   "role": "Vanderbilt University",
+   "url": "https://spectrum.ieee.org/riemann-ai-proof"
+  }
+ ],
+ "faultlines": [
+  {
+   "title": "Lean says yes, but to which statement?",
+   "text": "A compiled Lean proof shows that the formal statement is true, and nothing more. Some October formalisations proved weaker results than their papers claimed. The MIT checks on both OpenAI and Alpöge leave statement fidelity open.",
+   "url": "https://www.notebookcheck.net/OpenAI-claims-an-AI-proof-of-the-abc-conjecture-What-is-verified.1476883.0.html",
+   "source": "Notebookcheck"
+  },
+  {
+   "title": "Proof by announcement",
+   "text": "On 7 December Alpöge published 41 Lean statements, abc among them, but not the proofs. The proofs reached MIT on 12 December, the day OpenAI posted overlapping ones. Several OpenAI results were announced by blog before anyone outside had checked them.",
+   "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+   "source": "Quanta"
+  },
+  {
+   "title": "Errors and withdrawals",
+   "text": "OpenAI withdrew three of its 722 October manuscripts within a day after a sign error spread into dependent papers, and revised 14 more. Bugs have also been reported in some of the December proofs.",
+   "url": "https://retractionwatch.com/2026/10/08/openai-withdraws-preprints-722-manuscripts-unsolved-math-problems/",
+   "source": "Retraction Watch"
+  },
+  {
+   "title": "Headlines that claim too much",
+   "text": "Anthropic's August result on zeros of the zeta function was widely read as progress on the Riemann hypothesis itself. OpenAI's Navier–Stokes claim used an external force, which is not the Clay problem. Its Yang–Mills claim covers existence, not the mass gap.",
+   "url": "https://scientificamerican.com/article/no-ai-didnt-just-solve-the-thorniest-problem-in-math",
+   "source": "Scientific American"
+  },
+  {
+   "title": "Proofs nobody can read",
+   "text": "The Riemann proof in Lean started at about 17 million lines, and a human-readable account is still to come. Tao opened a public Polymath project to work through it. Journal editors call some AI papers unreadable.",
+   "url": "https://spectrum.ieee.org/riemann-ai-proof",
+   "source": "IEEE Spectrum"
+  },
+  {
+   "title": "Can we trust the checker?",
+   "text": "Several soundness bugs in the Lean kernel were found and fixed this summer, including one that allowed a bogus disproof of the Collatz conjecture. Experts now advise rechecking with independent kernels and auditing the axioms.",
+   "url": "https://terrytao.wordpress.com/2026/10/09/what-mathematicians-should-know-about-the-lean-theorem-proverquestions-of-reliability-and-ai/",
+   "source": "Terence Tao"
+  }
+ ],
+ "critics": [
+  {
+   "featured": true,
+   "kind": "Declaration",
+   "date": "2026-09-11",
+   "title": "Fields Medallists: “A Severe Misalignment of AI in Mathematics”",
+   "text": "Fields Medallists warn that the companies' race to crack famous problems as a benchmark harms mathematics: results are announced in a rush, without proper write-ups or credit for earlier work, and the passing on of understanding to students is at risk. 25 signed at release, among them Deligne, Tao, Scholze, Viazovska and Maynard; the site now lists 28, and more than 8,500 researchers have endorsed it.",
+   "quote": "the push by AI companies to solve mathematical problems as a benchmark is detrimental",
+   "speaker": "Joint declaration of Fields Medallists",
+   "url": "https://mathandai.org/",
+   "source": "mathandai.org"
+  },
+  {
+   "kind": "Declaration",
+   "date": "2026-06-02",
+   "title": "The Leiden Declaration",
+   "text": "Written by a working group of 16 mathematicians and endorsed by the International Mathematical Union. It asks for disclosure of AI tools, human responsibility for every proof, peer review instead of press releases, and public AI research independent of industry. Over 4,500 people have signed.",
+   "quote": "Proper evaluation is endangered if results are communicated through informal channels such as press releases",
+   "speaker": "Leiden Declaration",
+   "url": "https://leidendeclaration.ai/",
+   "source": "leidendeclaration.ai"
+  },
+  {
+   "kind": "Open letter",
+   "date": "2026-09-10",
+   "title": "Caltech mathematicians against the “Mathathon”",
+   "text": "771 mathematicians objected to an event where AI companies were to hand out $2 million in credits to attack open problems. They accuse the companies of treating research as advertising and scooping human work. OpenAI withdrew its sponsorship the next day.",
+   "quote": "To put it bluntly, AI companies are engaging in research misconduct.",
+   "speaker": "Open letter, current and former Caltech mathematicians",
+   "url": "https://proofsandprompts.com/2026/09/10/open-letter-about-the-mathathon/",
+   "source": "Proofs and Prompts"
+  },
+  {
+   "kind": "Statement",
+   "date": "2026-09-08",
+   "title": "Buckmaster on the Navier–Stokes race",
+   "text": "Tristan Buckmaster (NYU) describes how OpenAI announced a Navier–Stokes blow-up along the very route he and Levent Alpöge had been pursuing quietly, and says his questions about whether their sessions were used went unanswered. He stresses he is not accusing anyone; OpenAI denied wrongdoing.",
+   "quote": "The community needs to have serious and unhurried discussion about where to go from here.",
+   "speaker": "Tristan Buckmaster, NYU Courant Institute",
+   "url": "https://courant.nyu.edu/~tristanb/statement.pdf",
+   "source": "Statement (PDF)"
+  },
+  {
+   "kind": "Blog",
+   "date": "2026-09-08",
+   "title": "Harris: a marketing operation",
+   "text": "Michael Harris (Columbia) argues that claiming a Clay prize problem for marketing degrades the field, and later that OpenAI's 722-paper release turns mathematicians into unpaid checkers.",
+   "quote": "demeaning to mathematics, exploiting the dignity and prestige of the field",
+   "speaker": "Michael Harris, Columbia University",
+   "url": "https://siliconreckoner.substack.com/p/if-you-dont-want-me-to-be-nice-then",
+   "source": "Silicon Reckoner"
+  },
+  {
+   "kind": "Blog",
+   "date": "2026-09-15",
+   "title": "Cohn: the technical debt of AI mathematics",
+   "text": "Henry Cohn, in a guest post on Tao's blog: AI output is often correct but cryptic, and checking and absorbing it becomes unpaid work for everyone else. Whoever publicises an AI result should also explain it.",
+   "quote": "AI companies and individuals are loudly taking credit for slop contributions",
+   "speaker": "Henry Cohn",
+   "url": "https://terrytao.wordpress.com/2026/09/15/the-technical-debt-of-ai-generated-mathematics/",
+   "source": "Terence Tao's blog"
+  },
+  {
+   "kind": "Article",
+   "date": "2026-10-05",
+   "title": "Secrecy, scraping and scooping",
+   "text": "Quanta reports that OpenAI keeps more than 100 important results secret, that mathematicians hide open conjectures from scrapers and rush out papers to avoid being scooped, and that students fear their training will turn into checking machine output.",
+   "quote": "What is happening is a huge damage to open science",
+   "speaker": "Tasmin Chu, Caltech",
+   "url": "https://www.quantamagazine.org/is-ai-the-end-of-math-as-we-know-it-20261005/",
+   "source": "Quanta Magazine"
+  },
+  {
+   "kind": "Statement",
+   "date": "2026-10-07",
+   "title": "Association for Human Mathematics: stop working with OpenAI",
+   "text": "After OpenAI's release of 700+ manuscripts, against the advice of its own advisory group, the association called it a show of power, not scholarship. It says it has over 1,200 members who refuse to collaborate with AI companies.",
+   "quote": "We urge mathematicians to discontinue their work with OpenAI",
+   "speaker": "Association for Human Mathematics",
+   "url": "https://www.ahmath.org/statements",
+   "source": "ahmath.org"
+  },
+  {
+   "kind": "Statement",
+   "date": "2026-11-20",
+   "title": "The same criticism of Anthropic's Riemann proof",
+   "text": "The association argues that nobody can take responsibility for, or even understand, a 17-million-line machine proof, and asks for democratic oversight of AI companies.",
+   "quote": "AI corporations hold an impoverished view of intelligence and human achievement.",
+   "speaker": "Association for Human Mathematics",
+   "url": "https://www.ahmath.org/statements",
+   "source": "ahmath.org"
+  },
+  {
+   "kind": "Statement",
+   "date": "2026-12-15",
+   "title": "AGMAI: transparency for results from internal models",
+   "text": "The advisory group around Gowers, Hairer, Witten and others criticises Anthropic's announcements by social-media post, withheld proofs and Lean code with scrambled names. It asks every AI company for readable proofs, clean code, prompts and compute figures.",
+   "quote": "announced in ways that do not meet the basic standards of scientific communication",
+   "speaker": "Advisory Group on Mathematics and AI",
+   "url": "https://agmai.org/",
+   "source": "agmai.org"
+  },
+  {
+   "kind": "Open letter",
+   "date": "2026-12-16",
+   "title": "“Condemn Alpöge and Anthropic's anti-scientific behavior”",
+   "text": "Álvaro Lozano-Robledo (UConn) accuses Anthropic's Levent Alpöge of announcing results by tweet, claiming priority without credit, releasing Lean code with scrambled names and no readable proofs, and blocking critics. He asks mathematicians to stop collaborating with Alpöge and the Lean community not to process obfuscated code. 327 people had co-signed by 17 December.",
+   "quote": "The mathematical community should condemn the anti-scientific behavior of Levent Alpöge and Anthropic",
+   "speaker": "Álvaro Lozano-Robledo, University of Connecticut",
+   "url": "https://mathandcobb.org/cosign/",
+   "source": "mathandcobb.org"
+  },
+  {
+   "kind": "Article",
+   "date": "2026-12-12",
+   "title": "A point-scoring race",
+   "text": "Scientific American on the December week in which OpenAI posted proofs overlapping Anthropic's announced results: mathematicians describe the race as PR-driven.",
+   "quote": "a few entities are trying to play this game of scoring points",
+   "speaker": "Nestor Guillen, New York University",
+   "url": "https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/",
+   "source": "Scientific American"
+  }
+ ]
+}

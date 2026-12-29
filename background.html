@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Background · AI Math War</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="background">
+<div class="progress" id="progress"></div>
+<nav class="nav" aria-label="Sections">
+  <a class="brand" href="index.html"><b>&gt;</b> AI Math War</a>
+  <div class="nav-links">
+    <a href="index.html#highlights">Highlights</a>
+    <a href="index.html#latest">Latest news</a>
+    <a href="index.html#race">Timeline</a>
+    <a href="index.html#score">Score</a>
+    <a href="problems.html">All problems</a>
+    <a href="background.html" class="on" aria-current="page">Background</a>
+  </div>
+  <a class="nav-out" href="https://ssenge.github.io/LAIF/" target="_blank" rel="noopener">LAIF ↗</a>
+</nav>
+<main id="top">
+<section id="background" class="sec subhead">
+  <div class="wrap">
+    <p class="mono crumb"><a href="index.html">AI Math War</a> / Background</p>
+    <div class="sec-head">
+      <h2>Background</h2>
+    </div>
+    <div id="bgBody">
+      <div class="bg-grid">
+        <article class="clip" id="clip"></article>
+        <article class="clip" id="own"></article>
+      </div>
+      <div class="how">
+        <h3>How AI does maths now</h3>
+        <div class="how-grid">
+          <div class="how-row"><span class="how-n">A</span><div><b>Reasoning models</b> write proofs in ordinary mathematical language. Fast and broad, but a human must check every line.</div></div>
+          <div class="how-row"><span class="how-n">B</span><div><b>Formal provers</b> write proofs in Lean, which a computer checks. Trustworthy, provided the formal statement says what the conjecture says.</div></div>
+          <div class="how-row"><span class="how-n">C</span><div><b>Autoformalisation</b> means AI translates written proofs into Lean, now at the scale of whole textbooks. Quality varies, and this is where wrong statements creep in.</div></div>
+          <div class="how-row"><span class="how-n">D</span><div><b>Search systems</b> try millions of constructions and keep the best: new bounds, new counterexamples.</div></div>
+        </div>
+      </div>
+      <h3 class="faults-h" id="voices-h">What mathematicians say</h3>
+      <div class="voices" id="voices"></div>
+      <div class="critics" id="critics-sec">
+        <h3 class="faults-h">Critical voices</h3>
+        <p class="sub-lede">Many mathematicians welcome the results but object to how the labs go about them: proofs announced before anyone can check them, open problems used as benchmarks, little credit or openness towards the community.</p>
+        <ol class="critics-list" id="critics"></ol>
+      </div>
+      <h3 class="faults-h">Fault lines</h3>
+      <ol class="faults" id="faults"></ol>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="subfoot"><div class="wrap"><a href="index.html">← AI Math War</a><span class="mono" id="footUpdated"></span></div></footer>
+
+<div class="scrim" id="scrim" hidden></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle" hidden>
+  <button type="button" class="close" id="mClose" aria-label="Close">×</button>
+  <div class="modal-in" id="mBody"></div>
+</div>
+
+<script src="viz.js"></script>
+<script src="labs.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

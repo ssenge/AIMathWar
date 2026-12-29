@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>All problems · AI Math War</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="problems">
+<div class="progress" id="progress"></div>
+<nav class="nav" aria-label="Sections">
+  <a class="brand" href="index.html"><b>&gt;</b> AI Math War</a>
+  <div class="nav-links">
+    <a href="index.html#highlights">Highlights</a>
+    <a href="index.html#latest">Latest news</a>
+    <a href="index.html#race">Timeline</a>
+    <a href="index.html#score">Score</a>
+    <a href="problems.html" class="on" aria-current="page">All problems</a>
+    <a href="background.html">Background</a>
+  </div>
+  <a class="nav-out" href="https://ssenge.github.io/LAIF/" target="_blank" rel="noopener">LAIF ↗</a>
+</nav>
+<main id="top">
+<section id="board" class="sec subhead">
+  <div class="wrap">
+    <p class="mono crumb"><a href="index.html">AI Math War</a> / All problems</p>
+    <div class="sec-head">
+      <h2>All problems</h2>
+      <span class="mono muted" id="boardMeta"></span>
+    </div>
+    <p class="sub-lede">Every famous problem an AI system has solved or claimed, with the lab, the area, the importance score (<a href="index.html#score">how we score</a>) and how far the proof has been checked (<a href="#checks">what the stamps mean</a>).</p>
+    <div class="filters" role="search">
+      <input type="search" id="q" placeholder="Search a problem, lab or person" aria-label="Search">
+      <div class="chips" id="fieldChips" aria-label="Field"></div>
+      <div class="selects">
+        <select id="fLab" aria-label="Lab"></select>
+        <select id="fStatus" aria-label="Status"></select>
+        <select id="fSort" aria-label="Sort">
+          <option value="new">Newest first</option>
+          <option value="score">Highest score first</option>
+          <option value="old">Oldest problem first</option>
+        </select>
+        <div class="seg" role="group" aria-label="View">
+          <button type="button" data-view="posters" class="on">Posters</button>
+          <button type="button" data-view="table">Table</button>
+        </div>
+      </div>
+    </div>
+    <div id="posters" class="posters"></div>
+    <div id="table" class="tbl-wrap" hidden></div>
+    <p class="empty" id="empty" hidden>No problem matches these filters.</p>
+    <button type="button" class="link-btn" id="moreBoard" hidden>Show more</button>
+  </div>
+</section>
+
+<section class="ladder-sec" id="checks">
+  <div class="wrap ladder-in">
+    <h2>A claim is not a proof.</h2>
+    <ol class="ladder" id="ladder"></ol>
+  </div>
+</section>
+</main>
+<footer class="subfoot"><div class="wrap"><a href="index.html">← AI Math War</a><span class="mono" id="footUpdated"></span></div></footer>
+
+<div class="scrim" id="scrim" hidden></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle" hidden>
+  <button type="button" class="close" id="mClose" aria-label="Close">×</button>
+  <div class="modal-in" id="mBody"></div>
+</div>
+
+<script src="viz.js"></script>
+<script src="labs.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

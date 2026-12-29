@@ -1,0 +1,1218 @@
+{
+ "updated": "2026-12-29",
+ "news": [
+  {
+   "date": "2026-12-27",
+   "headline": "OpenAI now claims the full Birch–Swinnerton-Dyer formula",
+   "summary": "Eight new manuscripts, dated 25 December, claim the leading-coefficient formula as well, for elliptic curves over ℚ and for abelian varieties over number fields, with OpenAI's own Lean proof of the strong form over ℚ. No one outside OpenAI has checked this part yet.",
+   "type": "claim",
+   "problem_ids": [
+    "bsd-conjecture"
+   ],
+   "source": {
+    "title": "openai/math history.md (December 25, 2026)",
+    "publisher": "OpenAI (GitHub)",
+    "url": "https://github.com/openai/math/blob/main/history.md"
+   }
+  },
+  {
+   "date": "2026-12-24",
+   "headline": "MIT repeats all 48 BSD checks under a stricter protocol: all pass",
+   "summary": "Sutherland reran every check of the 19 December release on freshly created machines in different AWS zones, with byte-identical exports. All 48 passed again. This covers the rank part, not the 25 December release.",
+   "type": "verification",
+   "problem_ids": [
+    "bsd-conjecture"
+   ],
+   "source": {
+    "title": "Lean exports of OpenAI's proofs of weak BSD and related results",
+    "publisher": "Andrew Sutherland, MIT",
+    "url": "https://math.mit.edu/~drew/openai-bsd/"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "headline": "Clay Institute: the BSD claim is of 'comparable importance' to the Riemann proof",
+   "summary": "The Clay Institute calls the Riemann announcement historic and the BSD release comparable, but says the road to rigorous human understanding will be arduous. Its prize rules predate formal proofs; their principles of correctness and broad acceptance still apply, unhurried.",
+   "type": "milestone",
+   "problem_ids": [
+    "bsd-conjecture",
+    "riemann-hypothesis"
+   ],
+   "source": {
+    "title": "Millennium Prize Problems Update",
+    "publisher": "Clay Mathematics Institute",
+    "url": "https://www.claymath.org/news/millennium-prize-problems-update-2/"
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "headline": "MIT check: OpenAI's Lean proofs of weak BSD and Tate for surfaces pass",
+   "summary": "Andrew Sutherland ran all five comparator challenges of the 19 December release on isolated machines, plus a sixth he extracted from the BSD proof: all checks passed, and the BSD statement matches the Formal Conjectures one exactly. The manuscripts themselves are unrefereed.",
+   "type": "verification",
+   "problem_ids": [
+    "bsd-conjecture",
+    "tate-conjecture-divisors"
+   ],
+   "source": {
+    "title": "Lean exports of OpenAI's proofs of weak BSD and related results",
+    "publisher": "Andrew Sutherland, MIT",
+    "url": "https://math.mit.edu/~drew/openai-bsd/"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "headline": "OpenAI claims the Birch–Swinnerton-Dyer rank conjecture, a Millennium Prize Problem",
+   "summary": "Four manuscripts (about 2,600 pages) claim the BSD rank conjecture over the rationals, finite Tate–Shafarevich groups over number fields, the Riemann hypothesis for elliptic curves and the Tate conjecture for divisors in characteristic p. The BSD leading-term formula stays open in general.",
+   "type": "claim",
+   "problem_ids": [
+    "bsd-conjecture",
+    "tate-conjecture-divisors"
+   ],
+   "source": {
+    "title": "openai/math history.md",
+    "publisher": "OpenAI (GitHub)",
+    "url": "https://github.com/openai/math/blob/main/history.md"
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "headline": "Science names AI's impact on mathematics the 2026 Breakthrough of the Year",
+   "summary": "The journal cites hundreds of AI-written papers and proposed proofs of decades-old problems, the Riemann hypothesis among them, while stressing that many have not been independently checked. Nature named Tristan Buckmaster one of its scientists of the year for Navier–Stokes.",
+   "type": "milestone",
+   "problem_ids": [
+    "navier-stokes",
+    "riemann-hypothesis"
+   ],
+   "source": {
+    "title": "Science chooses the impact of AI on mathematics as breakthrough of the year",
+    "publisher": "Science Media Centre Spain",
+    "url": "https://sciencemediacentre.es/en/node/8446"
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "headline": "Experts: the new elliptic-curve algorithm is far from practical",
+   "summary": "Tim Ruffing estimates it beats today's attacks only on curves above about 20,000 bits; Bitcoin uses 256. Matt Corallo still calls it a real theoretical crack in elliptic-curve cryptography.",
+   "type": "analysis",
+   "problem_ids": [
+    "ecdlp-subexponential"
+   ],
+   "source": {
+    "title": "AI-generated research claims new theoretical advance in breaking cryptography used by Bitcoin",
+    "publisher": "The Block",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792"
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "headline": "Lean-checked subexponential algorithm claimed for elliptic-curve discrete logarithms",
+   "summary": "Kaiyi Zhang (Tsinghua) posted preprints, written largely by OpenAI Codex, claiming a subexponential classical attack on every elliptic curve. Lean checks that such an algorithm exists; no human has reviewed it yet.",
+   "type": "claim",
+   "problem_ids": [
+    "ecdlp-subexponential"
+   ],
+   "source": {
+    "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+    "publisher": "Hexagon",
+    "url": "https://hexagonmath.org/2612.02490v1"
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "headline": "Open letter calls on mathematicians to condemn Alpöge and Anthropic",
+   "summary": "UConn's Álvaro Lozano-Robledo accuses Alpöge of announcing results by tweet, withholding readable proofs and obfuscating Lean code, and asks colleagues to stop collaborating with him. A co-sign page had 327 names by 17 December; Anthropic has not responded.",
+   "type": "dispute",
+   "problem_ids": [
+    "abc-conjecture",
+    "riemann-hypothesis",
+    "vojta-conjecture"
+   ],
+   "source": {
+    "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+    "publisher": "Proofs and Prompts (Álvaro Lozano-Robledo)",
+    "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/"
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "headline": "Sutherland's readable edition of the Alpöge release: 62 further theorems, 60 pass all checks",
+   "summary": "Sutherland renamed the release's 282,317 coded identifiers and found 62 theorems beyond the 41 announced; the 60 with standalone statements pass all eight checks. He again notes that whether the statements say what is intended is a separate question.",
+   "type": "verification",
+   "problem_ids": [
+    "vojta-conjecture"
+   ],
+   "source": {
+    "title": "Verification of the Alpöge–Anonymous–Claude Lean proofs",
+    "publisher": "MIT (Andrew Sutherland)",
+    "url": "https://math.mit.edu/~drew/alpoge-anon-claude/"
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "headline": "MIT check: all OpenAI abc and Vojta Lean proofs pass",
+   "summary": "Andrew Sutherland's final runs accept OpenAI's abc (four challenges) and Vojta (three challenges) proofs after earlier Comparator rejections were fixed without changing the proofs. He stresses statement fidelity is a separate question.",
+   "type": "verification",
+   "problem_ids": [
+    "abc-conjecture",
+    "vojta-conjecture"
+   ],
+   "source": {
+    "title": "Verification of OpenAI's abc Lean proofs",
+    "publisher": "Andrew Sutherland, MIT",
+    "url": "https://math.mit.edu/~drew/abc/"
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "headline": "Tao publishes a 'motivated' explanation of the AI counterexample to the invariant subspace problem",
+   "summary": "Terence Tao reconstructed how Claude's terse five-page counterexample might have been discovered. He argues that with raw proofs now cheap, the narrative of a paper becomes the valuable part.",
+   "type": "analysis",
+   "problem_ids": [
+    "invariant-subspace-problem"
+   ],
+   "source": {
+    "title": "A motivated explanation of the negative solution to the invariant subspace problem",
+    "publisher": "Terence Tao, What's new",
+    "url": "https://terrytao.wordpress.com/2026/12/15/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem/"
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "headline": "OfficeChai spotlights Economist chart: AI resolved ~30 of maths' top 100 problems in 2026",
+   "summary": "The Economist chart 'All right for sums', based on Damon Binder's data, shows about one top-100 resolution a year since 1975 and just over 30 in 2026 to 24 November, mostly by AI. Counts include claimed and Lean-only results.",
+   "type": "analysis",
+   "problem_ids": [],
+   "source": {
+    "title": "AI Has Solved More Of Math's Top 100 Problems In 2026 Than Humans Did In The Previous 30 Years Combined, Economist Chart Shows",
+    "publisher": "OfficeChai",
+    "url": "https://officechai.com/ai/ai-has-solved-more-of-maths-top-100-problems-in-2026-than-humans-did-in-the-previous-30-years-combined-economist-chart-shows/"
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "headline": "OpenAI adds a claimed proof of Beal's conjecture to its math repository",
+   "summary": "A manuscript dated 14 December, committed 15 December, claims Beal's conjecture with a separate Lean development of the central theorem; OpenAI labels the collection raw research data. No outside review reported yet.",
+   "type": "claim",
+   "problem_ids": [
+    "beal-conjecture"
+   ],
+   "source": {
+    "title": "OpenAI Releases Model-Generated Proof of Beal's Conjecture",
+    "publisher": "Unite.AI",
+    "url": "https://www.unite.ai/openai-releases-model-generated-proof-of-beals-conjecture/"
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "headline": "OpenAI posts proof of Beal's conjecture, with new route to Fermat's Last Theorem",
+   "summary": "Four manuscripts claim Beal's conjecture and the Erdős–Mollin–Walsh conjecture; the Lean proof of Beal and FLT passed Sutherland's independent checks.",
+   "type": "claim",
+   "problem_ids": [
+    "beal-conjecture"
+   ],
+   "source": {
+    "title": "openai/math history.md",
+    "publisher": "OpenAI (GitHub)",
+    "url": "https://github.com/openai/math/blob/main/history.md"
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "headline": "Nature: researchers stunned by OpenAI's number-theory batch",
+   "summary": "Nature reports reactions to the abc, extended Riemann and Vojta claims; Taylor Dupuy said he would have put such results 200 years away.",
+   "type": "analysis",
+   "problem_ids": [
+    "abc-conjecture",
+    "extended-riemann-hypothesis",
+    "vojta-conjecture"
+   ],
+   "source": {
+    "title": "'Alien genius': OpenAI's latest maths claims stun researchers",
+    "publisher": "Nature",
+    "url": "https://www.nature.com/articles/d41586-026-04079-8"
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "headline": "Polynomial-time discrete logarithm in binary fields claimed, with a Lean proof",
+   "summary": "The same researcher posted a 117-page, largely AI-generated paper claiming a deterministic polynomial-time algorithm for discrete logarithms in binary fields. Lean checks polynomial time, with an astronomically large exponent.",
+   "type": "claim",
+   "problem_ids": [
+    "binary-field-dlog-polynomial"
+   ],
+   "source": {
+    "title": "A deterministic polynomial-time algorithm for discrete logarithms in binary fields",
+    "publisher": "GitHub, kzoacn/math",
+    "url": "https://github.com/kzoacn/math"
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "headline": "All 41 Alpöge–Claude Lean statements pass Sutherland's checks",
+   "summary": "Andrew Sutherland's record shows 15 Lean projects (14.6M lines) proving all 41 statements, including abc and Vojta. He stresses that whether the statements mean what is intended is not settled.",
+   "type": "verification",
+   "problem_ids": [
+    "abc-conjecture",
+    "vojta-conjecture"
+   ],
+   "source": {
+    "title": "Alpöge–Anonymous–Claude results: verification record",
+    "publisher": "Andrew Sutherland, MIT",
+    "url": "https://math.mit.edu/~drew/alpoge-anon-claude/"
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "headline": "Mathematicians criticise obfuscated Lean code behind Alpöge's abc claim",
+   "summary": "The code compiles, but names and definitions are replaced by random identifiers. Daniel Litt called it anti-scientific, and Elliot Glazer and Hanul Jeon also objected.",
+   "type": "dispute",
+   "problem_ids": [
+    "abc-conjecture",
+    "vojta-conjecture"
+   ],
+   "source": {
+    "title": "\"Anti-Scientific Behaviour\": Levent Alpoge's Newer Math Proofs Compile But Are Obfuscated, Say Mathematicians",
+    "publisher": "OfficeChai",
+    "url": "https://officechai.com/ai/anti-scientific-behaviour-levent-alpoges-newer-math-proofs-compile-but-are-obfuscated-say-mathematicians/"
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "headline": "Independent checks confirm Anthropic's Lean proof of Fermat's Last Theorem",
+   "summary": "Sutherland's record, updated 14 Dec, reports that all 60,475 modules build and are accepted by multiple kernels, and the statement matches Mathlib's FLT byte-for-byte.",
+   "type": "verification",
+   "problem_ids": [],
+   "source": {
+    "title": "Fermat's Last Theorem: Lean verification record",
+    "publisher": "Andrew Sutherland, MIT",
+    "url": "https://math.mit.edu/~drew/flt/"
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "headline": "Mathematician calls OpenAI's Riemann proof a 'psychedelic dream'",
+   "summary": "Abhishek Saha says the ERH paper leans on two other AI-generated papers and looks very unlike human number theory; MIT Lean checks passed.",
+   "type": "dispute",
+   "problem_ids": [
+    "extended-riemann-hypothesis"
+   ],
+   "source": {
+    "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof 'a psychedelic dream'",
+    "publisher": "The Decoder",
+    "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/"
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "headline": "What is actually verified in OpenAI's abc claim",
+   "summary": "Sutherland rebuilt OpenAI's abc Lean files on 12 December and they passed all checks, but no mathematician had reviewed the papers and statement fidelity remains a separate question.",
+   "type": "verification",
+   "problem_ids": [
+    "abc-conjecture"
+   ],
+   "source": {
+    "title": "OpenAI claims an AI proof of the abc conjecture: What is verified",
+    "publisher": "Notebookcheck",
+    "url": "https://www.notebookcheck.net/OpenAI-claims-an-AI-proof-of-the-abc-conjecture-What-is-verified.1476883.0.html"
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "headline": "OpenAI claims extended Riemann hypothesis, abc and Schanuel in 12 new papers",
+   "summary": "The batch builds on 'arithmetic tensor geometry' and overlaps with problems Anthropic's Levent Alpöge claimed on 7 December; some proofs come with full Lean code.",
+   "type": "claim",
+   "problem_ids": [
+    "abc-conjecture",
+    "extended-riemann-hypothesis",
+    "gross-kuzmin",
+    "leopoldt-conjecture",
+    "mumford-tate-conjecture",
+    "odd-zeta-values",
+    "p-adic-schanuel",
+    "schanuel-conjecture",
+    "vojta-conjecture",
+    "zagier-conjecture"
+   ],
+   "source": {
+    "title": "openai/math history.md",
+    "publisher": "OpenAI (GitHub)",
+    "url": "https://github.com/openai/math/blob/main/history.md"
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "headline": "Independent Lean checks of OpenAI's ERH proof pass",
+   "summary": "Andrew Sutherland (MIT) and Michael Rubinstein (Waterloo) both report the ~200,000-line Lean proof compiles, uses only standard axioms and passes Comparator.",
+   "type": "verification",
+   "problem_ids": [
+    "extended-riemann-hypothesis"
+   ],
+   "source": {
+    "title": "Verification of OpenAI's Lean proof: ERH and Hecke/Artin",
+    "publisher": "Andrew Sutherland, MIT",
+    "url": "https://math.mit.edu/~drew/erh/"
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "headline": "Scientific American: 'math war' between OpenAI and Anthropic",
+   "summary": "OpenAI's release preempts parts of Alpöge's claims; external mathematicians verified some proofs, including Schanuel, while bugs were found in others.",
+   "type": "analysis",
+   "problem_ids": [
+    "extended-riemann-hypothesis",
+    "schanuel-conjecture"
+   ],
+   "source": {
+    "title": "Math war erupts as OpenAI undercuts Anthropic proof claims",
+    "publisher": "Scientific American",
+    "url": "https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/"
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "headline": "DeepMind publishes Lean code behind its Cohen–Lenstra claims",
+   "summary": "Two Lean 4 packages (about 3.87M and 151k lines) went into the google-deepmind/superhuman repo. As of the report, nobody outside had built them or checked them against the papers.",
+   "type": "paper",
+   "problem_ids": [
+    "cohen-lenstra-5-torsion"
+   ],
+   "source": {
+    "title": "Carlo Pagano's Math Claim Now Has Public Lean Code",
+    "publisher": "digidai",
+    "url": "https://digidai.github.io/2026/12/12/carlo-pagano-gemini-math-public-check/"
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "headline": "Reuters: mathematicians call AI the biggest change to their field in decades",
+   "summary": "Wire feature on careers and power: the best tools sit inside companies, early-career researchers are unsure how to build a CV, and many mathematicians now supervise AI systems like students.",
+   "type": "analysis",
+   "problem_ids": [],
+   "source": {
+    "title": "AI upends mathematics as machines tackle problems once reserved for humans",
+    "publisher": "Reuters (via CP24)",
+    "url": "https://www.cp24.com/news/world/2026/12/12/ai-upends-mathematics-as-machines-tackle-problems-once-reserved-for-humans/"
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "headline": "Frank Calegari: 'The future of math'",
+   "summary": "The number theorist expects most stated conjectures to fall to AI tools and urges senior mathematicians to shape training, funding and access so the profession remains a meaningful career.",
+   "type": "analysis",
+   "problem_ids": [],
+   "source": {
+    "title": "The future of math",
+    "publisher": "Persiflage (Frank Calegari's blog)",
+    "url": "https://galoisrepresentations.org/2026/12/12/the-future-of-math/"
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "headline": "Quanta: AI 'avalanche' continues to sweep over math",
+   "summary": "Overview of a week of AI claims, including OpenAI's exotic four-sphere and Anthropic's invariant subspace counterexample.",
+   "type": "analysis",
+   "problem_ids": [
+    "smooth-4d-poincare"
+   ],
+   "source": {
+    "title": "The AI Avalanche Continues to Sweep Over Math",
+    "publisher": "Quanta Magazine",
+    "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "headline": "Google Research: Gemini 4 helped prove the symmetric q-stability conjecture on [1/2, 9]",
+   "summary": "Google researchers report a Lean-verified proof for a 2005 Mossel–O'Donnell problem. Nankai's Lei Yu called it a major advance.",
+   "type": "claim",
+   "problem_ids": [],
+   "source": {
+    "title": "Google Gemini 4 solves q-stability conjecture",
+    "publisher": "Interesting Engineering",
+    "url": "https://interestingengineering.com/ai-robotics/google-gemini-4-solves-q-stability-conjecture"
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "headline": "Illinois researchers claim AI-assisted proof of Saari's four-body conjecture",
+   "summary": "Two NCSA researchers say they proved Saari's 1970 conjecture using Codex, Google Antigravity and Claude Code, with the models cross-checking each other. No outside expert review has been reported, and the arXiv version covers equal masses only.",
+   "type": "claim",
+   "problem_ids": [],
+   "source": {
+    "title": "UI researchers prove 56-year old math conjecture with AI",
+    "publisher": "The Daily Illini",
+    "url": "https://dailyillini.com/news-stories/science-technology/2026/12/11/ui-researchers-prove-56-year-old-math-conjecture-with-ai/"
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "Exotic 4-sphere: Agol calls OpenAI's result 'the end of an era'",
+   "summary": "Scientific American reports Sutherland's rebuild confirmed the single exotic four-spheres from OpenAI and Anthropic; the infinite family is not yet checked.",
+   "type": "verification",
+   "problem_ids": [
+    "smooth-4d-poincare"
+   ],
+   "source": {
+    "title": "Last big question in topology solved by AI through infinite hordes of exotic spheres",
+    "publisher": "Scientific American",
+    "url": "https://www.scientificamerican.com/article/last-big-question-in-topology-solved-by-ai-through-infinite-hordes-of-exotic-spheres/"
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "headline": "Quanta: two AI-assisted constructions partially solve Yang–Mills",
+   "summary": "OpenAI's and the Sussman–Alpöge (Claude) constructions both build the field at short distances. Neither shows long-distance uniqueness or the mass gap.",
+   "type": "analysis",
+   "problem_ids": [
+    "yang-mills"
+   ],
+   "source": {
+    "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
+    "publisher": "Quanta Magazine",
+    "url": "https://quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209"
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "headline": "Two independent Lean proofs that smooth 4D Poincaré fails both check out",
+   "summary": "Sutherland verifies OpenAI's and Anthropic's Lean developments and shows their statements are equivalent.",
+   "type": "verification",
+   "problem_ids": [
+    "smooth-4d-poincare"
+   ],
+   "source": {
+    "title": "Verification of two Lean proofs that the smooth 4D Poincaré conjecture is false",
+    "publisher": "Andrew Sutherland, MIT",
+    "url": "https://math.mit.edu/~drew/exotic4sphere/"
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "headline": "Anonymath.ai launches for name-free, AI-checked results",
+   "summary": "A guest post by Raghu Meka on Tao's blog introduces a venue where results, including mostly AI-generated ones, can be published without author names after an AI correctness check.",
+   "type": "milestone",
+   "problem_ids": [],
+   "source": {
+    "title": "Anonymath.ai",
+    "publisher": "What's new (Terence Tao)",
+    "url": "https://terrytao.wordpress.com/2026/12/08/anonymath-ai/"
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "headline": "Schneier: AI cryptanalysis is an infrastructure problem, not a crisis",
+   "summary": "Reviewing Anthropic's lattice result and other AI-found attacks, Schneier argues none is practical yet and calls for faster, more agile replacement of deployed cryptography.",
+   "type": "analysis",
+   "problem_ids": [],
+   "source": {
+    "title": "AI's Cryptography Breakthroughs Present a Danger—and an Opportunity",
+    "publisher": "The Guardian / Schneier on Security",
+    "url": "https://www.schneier.com/essays/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html"
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "headline": "Alpöge announces abc and 40 more results 'heavily' using Claude, statements only",
+   "summary": "He published 41 Lean theorem statements, with proofs and key definitions withheld, covering abc over number fields, Vojta, Zilber–Pink, and effective Mordell and Roth.",
+   "type": "claim",
+   "problem_ids": [
+    "abc-conjecture",
+    "vojta-conjecture"
+   ],
+   "source": {
+    "title": "The AI Avalanche Continues to Sweep Over Math",
+    "publisher": "Quanta Magazine",
+    "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "headline": "Comparator check: anonymous singularities proof matches Formal Conjectures statement",
+   "summary": "Riccardo Brasca reported that the anonymous Lean code proves an independently written statement from the Formal Conjectures library using only standard axioms. Human review of the definitions by algebraic geometers is still pending.",
+   "type": "verification",
+   "problem_ids": [
+    "resolution-of-singularities-positive-characteristic"
+   ],
+   "source": {
+    "title": "Resolution of singularities in characteristic p: the Lean claim",
+    "publisher": "VibeMathLab",
+    "url": "https://vibemathlab.com/news/resolution-of-singularities-positive-characteristic-anonymous-lean-bhatt-kollar-2026-12"
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "headline": "Bhatt and Kollár post anonymous 4.5-million-line Lean proof of resolution of singularities",
+   "summary": "An anonymous sender gave the two algebraic geometers Lean code claiming resolution of singularities and semistable reduction in positive and mixed characteristic. The hosts disclaim any mathematical contribution and do not vouch for the LLM-written expositions.",
+   "type": "claim",
+   "problem_ids": [
+    "resolution-of-singularities-positive-characteristic"
+   ],
+   "source": {
+    "title": "An anonymous 4.5-million-line Lean proof claims to settle resolution of singularities",
+    "publisher": "AI Frontier Post",
+    "url": "https://aifrontierpost.com/articles/anonymous-lean-proof-resolution-of-singularities-claim/"
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "headline": "Kollár and Bhatt release anonymous 4.5-million-line Lean proof on resolution of singularities",
+   "summary": "The Princeton/IAS mathematicians compiled the anonymously sent code over two days and released it with LLM-written papers; they know the author but keep the identity private.",
+   "type": "claim",
+   "problem_ids": [
+    "resolution-of-singularities-positive-characteristic"
+   ],
+   "source": {
+    "title": "The AI Avalanche Continues to Sweep Over Math",
+    "publisher": "Quanta Magazine",
+    "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "headline": "DeepMind releases 'Formal Papers': ~25,000 papers translated into Lean 4 by Gemini 4",
+   "summary": "The GitHub collection machine-checks the proofs, but warns that statements may differ from the original papers and that mistakes should be expected. Some 2,273 papers were removed later that day without explanation.",
+   "type": "milestone",
+   "problem_ids": [],
+   "source": {
+    "title": "Google DeepMind publishes 25,000 papers in Lean 4",
+    "publisher": "Pasquale Pillitteri",
+    "url": "https://pasqualepillitteri.it/en/news/39763/google-deepmind-publishes-25-000-papers-in-lean-4"
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "headline": "OpenAI claims exotic four-spheres, refuting smooth 4D Poincaré conjecture",
+   "summary": "Six manuscripts give constructions via Khovanov homology and nonabelian monopoles; one exotic sphere is proved in Lean.",
+   "type": "claim",
+   "problem_ids": [
+    "smooth-4d-poincare"
+   ],
+   "source": {
+    "title": "openai/math history.md",
+    "publisher": "OpenAI (GitHub)",
+    "url": "https://github.com/openai/math/blob/main/history.md"
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "headline": "Clay Institute: Millennium Prize evaluation stays deliberately unhurried",
+   "summary": "Clay calls Alpöge's formally verified RH proof historically significant and says it is still following evaluation of the Navier–Stokes claims; no prizes awarded.",
+   "type": "milestone",
+   "problem_ids": [
+    "extended-riemann-hypothesis",
+    "navier-stokes"
+   ],
+   "source": {
+    "title": "Millennium Prize Problems Update",
+    "publisher": "Clay Mathematics Institute",
+    "url": "https://www.claymath.org/news/millennium-prize-problems-update/"
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "headline": "OpenAI claims disproof of the smooth 4D Poincaré conjecture",
+   "summary": "OpenAI released an exotic 4-sphere construction with several proofs and a Lean formalisation that includes Freedman's 1981 theorem, which Lean developer Kim Morrison called possibly the hardest result to formalise.",
+   "type": "claim",
+   "problem_ids": [
+    "smooth-4d-poincare"
+   ],
+   "source": {
+    "title": "The AI Avalanche Continues to Sweep Over Math",
+    "publisher": "Quanta Magazine",
+    "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "headline": "DeepMind's Carlo Pagano claims Cohen–Lenstra 5-torsion average with Gemini 4 agents",
+   "summary": "A 191-page preprint claims the average 5-torsion in imaginary quadratic class groups is 2, and a 70-page companion bounds 3-torsion. Neither is peer reviewed, and no outside expert verdict has been found yet.",
+   "type": "claim",
+   "problem_ids": [
+    "cohen-lenstra-5-torsion"
+   ],
+   "source": {
+    "title": "DeepMind says its AI cracked a math problem unsolved for 42 years",
+    "publisher": "MACCUS",
+    "url": "https://maccus.fr/en/deepmind-cohen-lenstra/"
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "headline": "Ring theorists publish guide to the AI-found Köthe counterexample",
+   "summary": "Pace Nielsen and Manuel Reyes posted a 21-page exposition that motivates, simplifies and traces the origins of the autonomously constructed counterexample, treating Köthe's conjecture as resolved.",
+   "type": "analysis",
+   "problem_ids": [
+    "koethe-conjecture"
+   ],
+   "source": {
+    "title": "Understanding the counterexample to Köthe's conjecture",
+    "publisher": "arXiv",
+    "url": "https://arxiv.org/abs/2612.04921"
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "headline": "Quanta: OpenAI and Anthropic both claim VP ≠ VNP",
+   "summary": "Both labs announced proofs of the algebraic analogue of P vs NP (posted in late November), which many experts regard as a prerequisite for the full problem.",
+   "type": "claim",
+   "problem_ids": [
+    "vp-vs-vnp"
+   ],
+   "source": {
+    "title": "Quanta Transformation updates: Dual proofs of the 'VP versus VNP' conjecture",
+    "publisher": "Quanta Magazine",
+    "url": "https://www.quantamagazine.org/updates/transformation/"
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "headline": "Anthropic posts Claude-found counterexample to the invariant subspace problem",
+   "summary": "An operator on ℓ² with no nontrivial closed invariant subspace, with a five-page paper and Lean proof in anthropics/formal-math. No external review yet.",
+   "type": "claim",
+   "problem_ids": [
+    "invariant-subspace-problem"
+   ],
+   "source": {
+    "title": "isp-hilbert-spaces README",
+    "publisher": "GitHub (anthropics/formal-math)",
+    "url": "https://raw.githubusercontent.com/anthropics/formal-math/main/isp-hilbert-spaces/README.md"
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "headline": "Anthropic posts AI counterexample to the invariant subspace problem",
+   "summary": "An Anthropic GitHub repository presents an operator on infinite-dimensional Hilbert space with no non-trivial invariant subspace; Tao called the proof surprisingly elementary while still checking it.",
+   "type": "claim",
+   "problem_ids": [
+    "invariant-subspace-problem"
+   ],
+   "source": {
+    "title": "The AI Avalanche Continues to Sweep Over Math",
+    "publisher": "Quanta Magazine",
+    "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "headline": "Binder quantifies the 'mathocalypse': 95 of top 300 problems resolved in 2026",
+   "summary": "Analysis ranking ~1,100 named problems by literature attention finds 88 of 95 2026 resolutions involved AI, at an estimated ~$110 compute per typical solution; later the basis of The Economist's chart.",
+   "type": "analysis",
+   "problem_ids": [],
+   "source": {
+    "title": "Quantifying the mathocalypse",
+    "publisher": "Defenses in Depth",
+    "url": "https://defensesindepth.bio/quantifying-the-mathocalypse/"
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "headline": "IEEE Spectrum: does a certified proof nobody understands count?",
+   "summary": "Feature on the Riemann Lean proof (17.4 million lines, later ~113,000), the Clay prize's publication and acceptance rules, and expert disagreement over what a proof is.",
+   "type": "analysis",
+   "problem_ids": [
+    "riemann-hypothesis"
+   ],
+   "source": {
+    "title": "The Proof That Shook Mathematics",
+    "publisher": "IEEE Spectrum",
+    "url": "https://spectrum.ieee.org/riemann-ai-proof"
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "headline": "Lean paper checks AlphaEvolve's Ramsey witness graphs",
+   "summary": "Mayank Kejriwal's 'Small Ramsey numbers in Lean' proves R(3,6)=18 formally and checks eleven lower-bound graphs, including AlphaEvolve's, by compiled evaluation.",
+   "type": "verification",
+   "problem_ids": [],
+   "source": {
+    "title": "Small Ramsey numbers in Lean (arXiv:2612.04412)",
+    "publisher": "arXiv",
+    "url": "https://arxiv.org/abs/2612.04412"
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "headline": "Preprint claims Saari's conjecture for four equal masses",
+   "summary": "Ayan Mitra and Phuong Cao posted a proof for the planar four-body problem with equal masses, with verification scripts and a partial Lean formalization available on request.",
+   "type": "paper",
+   "problem_ids": [],
+   "source": {
+    "title": "Saari's conjecture for four equal masses in the plane",
+    "publisher": "arXiv",
+    "url": "https://arxiv.org/abs/2612.01111"
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "headline": "Anthropic says its lattice cryptography results have no practical impact today",
+   "summary": "After weekend rumours that an AI lab had broken lattice-based encryption, Anthropic said its findings do not affect current security systems; experts called much of the speculation inflated.",
+   "type": "claim",
+   "problem_ids": [],
+   "source": {
+    "title": "Get Ready for the Day AI Breaks the Locks on the Internet",
+    "publisher": "Foreign Policy (David Ignatius)",
+    "url": "https://foreignpolicy.com/2026/12/01/ai-internet-security-anthropic-stock-market-cybersecurity/"
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "headline": "Anthropic publishes 'galactic' quantum algorithms for structured lattices",
+   "summary": "A 283-page Claude-discovered paper claims quasi-polynomial quantum attacks on Module-LWE, which underlies ML-KEM and ML-DSA, asymptotically. Anthropic and CIRG say there is no practical threat.",
+   "type": "claim",
+   "problem_ids": [],
+   "source": {
+    "title": "Anthropic publishes AI-discovered quasi-polynomial quantum algorithm for structured lattices",
+    "publisher": "Quantum Computing Report",
+    "url": "https://quantumcomputingreport.com/anthropic-publishes-ai-discovered-quasi-polynomial-quantum-algorithm-for-structured-lattices/"
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "headline": "Google Research announces Gemini 4 Carbon proof of Hadwiger's covering conjecture in 3D",
+   "summary": "Aiger, Har-Peled and Žužić's preprint claims 8 smaller copies always cover a 3D convex body, with a Lean 4 formalization. Independent review is still pending.",
+   "type": "claim",
+   "problem_ids": [
+    "hadwiger-covering-3d"
+   ],
+   "source": {
+    "title": "Gemini-assisted proof of Hadwiger covering conjecture",
+    "publisher": "Interesting Engineering",
+    "url": "https://interestingengineering.com/ai-robotics/gemini-assisted-proof-hadwiger-covering-conjecture"
+   }
+  },
+  {
+   "date": "2026-11-27",
+   "headline": "All checks finish on the RH/GRH Lean proof",
+   "summary": "Sutherland reports that multiple kernels, including lean4lean on all 175,187 modules, accept the proof of RH and GRH for Dirichlet L-functions.",
+   "type": "verification",
+   "problem_ids": [
+    "riemann-hypothesis"
+   ],
+   "source": {
+    "title": "Verification files for a Lean proof of the Riemann Hypothesis",
+    "publisher": "Andrew Sutherland, MIT",
+    "url": "https://math.mit.edu/~drew/grh/"
+   }
+  },
+  {
+   "date": "2026-11-27",
+   "headline": "Viral '149 problems solved in 2026' chart disputed by Thomas Bloom",
+   "summary": "An X animation crediting 2026 with 149 solved problems drew criticism from erdosproblems.com's keeper, partly because his database only started dating solutions in September 2025.",
+   "type": "dispute",
+   "problem_ids": [],
+   "source": {
+    "title": "A viral chart credits AI with 149 math breakthroughs. Mathematicians dispute the count",
+    "publisher": "Newzino (aggregator)",
+    "url": "https://newzino.com/story/ai-mathematical-problem-solving"
+   }
+  },
+  {
+   "date": "2026-11-26",
+   "headline": "OpenAI's 'exponent is exactly 9/4' lower bound still unreviewed",
+   "summary": "The 9/4 upper bound had been re-proved by several outside groups, but the new lower bound had no expert review and its Lean check covered only division-free circuits.",
+   "type": "analysis",
+   "problem_ids": [
+    "matrix-multiplication-exponent"
+   ],
+   "source": {
+    "title": "OpenAI Claims Matrix Multiplication Exponent Is Exactly 9/4; Lower Bound Lacks Expert Review",
+    "publisher": "Tech Times",
+    "url": "https://www.techtimes.com/articles/331575/20261126/openai-claims-matrix-multiplication-exponent-exactly-9-4-lower-bound-lacks-expert-review.htm"
+   }
+  },
+  {
+   "date": "2026-11-25",
+   "headline": "Shorter Lean proofs of RH shrink 17 million lines to about 113,000",
+   "summary": "A compact and a readable edition (lsernau/grh-lean) prove the same five RH/GRH theorems and pass the same checks. Commenters say they use different mathematics from the original.",
+   "type": "paper",
+   "problem_ids": [
+    "riemann-hypothesis"
+   ],
+   "source": {
+    "title": "Shorter Lean proofs of the Riemann Hypothesis for Dirichlet L-functions",
+    "publisher": "Andrew Sutherland, MIT",
+    "url": "https://math.mit.edu/~drew/shortgrh/"
+   }
+  },
+  {
+   "date": "2026-11-25",
+   "headline": "Google's Cogentic agent claims first proven L[1/3] factoring algorithm",
+   "summary": "One of six AI-written papers claims unconditional expected time L_N[1/3,105] for factoring. The Lean proofs have not been released, no outside verification has been reported, and there is no impact on RSA.",
+   "type": "claim",
+   "problem_ids": [],
+   "source": {
+    "title": "Cogentic factoring proof",
+    "publisher": "PostQuantum.com",
+    "url": "https://postquantum.com/security-pqc/cogentic-factoring-proof/"
+   }
+  },
+  {
+   "date": "2026-11-24",
+   "headline": "OpenAI: matrix multiplication exponent is 9/4; Smale's 9th problem answered",
+   "summary": "Nine manuscripts on Euclidean tensor geometry claim ω = 9/4, strongly polynomial linear programming, a disproof of the polynomial Hirsch conjecture and a sunflower bound.",
+   "type": "claim",
+   "problem_ids": [
+    "erdos-rado-sunflower",
+    "matrix-multiplication-exponent",
+    "polynomial-hirsch-conjecture",
+    "smale-ninth-problem",
+    "vp-vs-vnp"
+   ],
+   "source": {
+    "title": "openai/math history.md",
+    "publisher": "OpenAI (GitHub)",
+    "url": "https://github.com/openai/math/blob/main/history.md"
+   }
+  },
+  {
+   "date": "2026-11-24",
+   "headline": "G.R.H. Polymath launched to extract a human-readable proof",
+   "summary": "Sahay, Sawin and Silberman, on Tao's blog, organise a public effort to understand the Lean-only proof of GRH and write it up.",
+   "type": "analysis",
+   "problem_ids": [
+    "riemann-hypothesis"
+   ],
+   "source": {
+    "title": "G.R.H. Polymath",
+    "publisher": "Terence Tao, What's new",
+    "url": "https://terrytao.wordpress.com/2026/11/24/g-r-h-polymath/"
+   }
+  },
+  {
+   "date": "2026-11-24",
+   "headline": "Nature: mathematicians brace for 'the end of mathematics as we know it'",
+   "summary": "Feature on secrecy, scooping fears, PhD training and a survey in which 89% of UK maths PhD students expect AI to weaken their development.",
+   "type": "analysis",
+   "problem_ids": [],
+   "source": {
+    "title": "AI is 'the end of mathematics as we know it' — where does the field go next?",
+    "publisher": "Nature",
+    "url": "https://www.nature.com/articles/d41586-026-03719-3"
+   }
+  },
+  {
+   "date": "2026-11-24",
+   "headline": "OpenAI claims the matrix multiplication exponent is exactly 9/4",
+   "summary": "A preprint pairs an October 9/4 upper bound with a new matching lower bound for formal arithmetic circuits; this is the last result inside the Economist chart's 24 November cut-off.",
+   "type": "claim",
+   "problem_ids": [
+    "matrix-multiplication-exponent"
+   ],
+   "source": {
+    "title": "OpenAI Claims Matrix Multiplication Exponent Is Exactly 9/4; Lower Bound Lacks Expert Review",
+    "publisher": "Tech Times",
+    "url": "https://www.techtimes.com/articles/331575/20261126/openai-claims-matrix-multiplication-exponent-exactly-9-4-lower-bound-lacks-expert-review.htm"
+   }
+  },
+  {
+   "date": "2026-11-23",
+   "headline": "OpenAI posts 'VP and VNP are different'",
+   "summary": "A manuscript with Lean proof claims the algebraic analogue of P ≠ NP; the result was obtained on 6 November.",
+   "type": "claim",
+   "problem_ids": [
+    "vp-vs-vnp"
+   ],
+   "source": {
+    "title": "openai/math history.md",
+    "publisher": "OpenAI (GitHub)",
+    "url": "https://github.com/openai/math/blob/main/history.md"
+   }
+  },
+  {
+   "date": "2026-11-23",
+   "headline": "Anthropic posts Claude-authored proof that VP ≠ VNP",
+   "summary": "A 70-page paper with Lean formalisation claims a quasi-polynomial circuit lower bound for the permanent. No human mathematician has checked it.",
+   "type": "claim",
+   "problem_ids": [
+    "vp-vs-vnp"
+   ],
+   "source": {
+    "title": "Anthropic says Claude proved VP ≠ VNP, tackling Valiant's 47-year-old conjecture",
+    "publisher": "Interesting Engineering",
+    "url": "https://interestingengineering.com/ai-robotics/claude-proves-vp-not-vnp-valiant-conjecture"
+   }
+  },
+  {
+   "date": "2026-11-21",
+   "headline": "Lean FRO and Mathlib Initiative certify the Riemann Hypothesis proof",
+   "summary": "A joint statement certifies that the statement and proof are correct, after reproduced builds, statement comparison and several independent proof checkers.",
+   "type": "verification",
+   "problem_ids": [
+    "riemann-hypothesis"
+   ],
+   "source": {
+    "title": "Lean verification of the Riemann Hypothesis",
+    "publisher": "Lean community blog",
+    "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"
+   }
+  },
+  {
+   "date": "2026-11-21",
+   "headline": "Association for Human Mathematics objects to the unreadable RH proof",
+   "summary": "The group argues that nobody can take responsibility for or understand the 17-million-line proof, and urges mathematicians to keep research free of AI models.",
+   "type": "dispute",
+   "problem_ids": [
+    "riemann-hypothesis"
+   ],
+   "source": {
+    "title": "Lean and Mathlib certify Alpöge's Claude-assisted Riemann hypothesis proof",
+    "publisher": "The Next Web",
+    "url": "https://thenextweb.com/news/lean-mathlib-certify-riemann-hypothesis-proof-alpoge-claude"
+   }
+  },
+  {
+   "date": "2026-11-21",
+   "headline": "Lean FRO and Mathlib Initiative certify the AI-assisted Riemann proof",
+   "summary": "A joint statement expressed full confidence that both the formal statement and the proof are correct; MIT's Sutherland compiled the code independently.",
+   "type": "verification",
+   "problem_ids": [
+    "riemann-hypothesis"
+   ],
+   "source": {
+    "title": "The AI Riemann hypothesis proof is true, independent mathematicians confirm",
+    "publisher": "Scientific American",
+    "url": "https://www.scientificamerican.com/article/the-ai-riemann-hypothesis-proof-is-almost-certainly-true-independent-mathematicians-attest/"
+   }
+  },
+  {
+   "date": "2026-11-20",
+   "headline": "Anthropic mathematician Levent Alpöge claims Riemann Hypothesis proof found with Claude",
+   "summary": "He released a four-page note and a 17.4-million-line Lean proof, also covering GRH for Dirichlet L-functions. Experts compiled it within hours.",
+   "type": "claim",
+   "problem_ids": [
+    "riemann-hypothesis"
+   ],
+   "source": {
+    "title": "Anthropic mathematician proves Riemann hypothesis, most famous problem in all of math",
+    "publisher": "Scientific American",
+    "url": "https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/"
+   }
+  },
+  {
+   "date": "2026-11-20",
+   "headline": "Buckmaster and Alpöge claim Navier–Stokes blow-up without external force",
+   "summary": "A 79-page paper with 600,000 lines of Lean claims finite-time singularities for the unforced equations. The numerical certificate the proof depends on is not yet released.",
+   "type": "claim",
+   "problem_ids": [
+    "navier-stokes"
+   ],
+   "source": {
+    "title": "Navier-Stokes can blow up with no outside force, Buckmaster and Alpöge say",
+    "publisher": "The Next Web",
+    "url": "https://thenextweb.com/news/navier-stokes-blow-up-without-force-buckmaster-alpoge"
+   }
+  },
+  {
+   "date": "2026-11-20",
+   "headline": "Human GRH proof posted the same day as the AI claim",
+   "summary": "AMS president Ravi Vakil posted Alessandro Masullo's AI-free draft proof of the generalised Riemann hypothesis, 12 years in the making; it is not formalised.",
+   "type": "paper",
+   "problem_ids": [
+    "riemann-hypothesis"
+   ],
+   "source": {
+    "title": "AI claimed a solution to the 167-year-old Riemann hypothesis — and a human did, too",
+    "publisher": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/"
+   }
+  },
+  {
+   "date": "2026-11-20",
+   "headline": "Anthropic's Levent Alpöge claims Riemann hypothesis proof with Claude",
+   "summary": "A four-page note links to about 17 million lines of Lean proving the generalised Riemann hypothesis; Quanta notes the human's expertise appears to have been essential.",
+   "type": "claim",
+   "problem_ids": [
+    "riemann-hypothesis"
+   ],
+   "source": {
+    "title": "Quanta Transformation updates: A claimed proof of the Riemann hypothesis",
+    "publisher": "Quanta Magazine",
+    "url": "https://www.quantamagazine.org/updates/transformation/"
+   }
+  },
+  {
+   "date": "2026-11-11",
+   "headline": "Physicists confirm OpenAI's Yang–Mills existence proof; mass gap still open",
+   "summary": "David Gross's committee says the withheld 1,147-page AI proof establishes existence of pure Yang–Mills theory and published Lean code on 10 November.",
+   "type": "verification",
+   "problem_ids": [
+    "yang-mills"
+   ],
+   "source": {
+    "title": "Scientists confirm OpenAI's blockbuster quantum physics result",
+    "publisher": "Scientific American",
+    "url": "https://www.scientificamerican.com/article/openais-shepherds-affirm-blockbuster-physics-result/"
+   }
+  },
+  {
+   "date": "2026-11-11",
+   "headline": "Quanta: autoformalisation is changing mathematics",
+   "summary": "AI translation of proofs into Lean has scaled to whole theories since summer 2026 (Axiom: Stacks Project, Weil conjectures), though earlier attempts were error-ridden.",
+   "type": "analysis",
+   "problem_ids": [],
+   "source": {
+    "title": "AI's ability to 'autoformalize' proofs is changing math",
+    "publisher": "Quanta Magazine",
+    "url": "https://www.quantamagazine.org/update/169054/"
+   }
+  },
+  {
+   "date": "2026-11-08",
+   "headline": "Stanford theorists publish exposition of the AI-found Aaronson–Ambainis proof",
+   "summary": "Blanc, Docter, Strassle and Tan restructure Turturean's proof, found with a non-public Anthropic model, into four steps with weaker parameters.",
+   "type": "analysis",
+   "problem_ids": [],
+   "source": {
+    "title": "Proof of the Aaronson-Ambainis Conjecture: An Exposition",
+    "publisher": "arXiv",
+    "url": "https://arxiv.org/abs/2611.11626"
+   }
+  },
+  {
+   "date": "2026-11-06",
+   "headline": "AI-assisted proof claims to settle the Aaronson–Ambainis conjecture",
+   "summary": "David Turturean (PSI) used a non-public Anthropic model. The main theorem and conjecture statement are Lean-checked, and wider scrutiny is pending.",
+   "type": "claim",
+   "problem_ids": [],
+   "source": {
+    "title": "AI-Assisted Proof Settles Longstanding Question About Quantum Speedups",
+    "publisher": "The Quantum Insider",
+    "url": "https://thequantuminsider.com/2026/11/06/ai-assisted-proof-settles-longstanding-question-about-quantum-speedups/"
+   }
+  },
+  {
+   "date": "2026-11-05",
+   "headline": "Axiom Math formalizes the entire Stacks Project in Lean",
+   "summary": "Axiom says its agents turned about 7,654 pages of algebraic geometry into about 16 million lines of Lean. This formalizes existing mathematics and does not claim any new result.",
+   "type": "milestone",
+   "problem_ids": [],
+   "source": {
+    "title": "Axiom Math wants to keep AI slop out of mathematics",
+    "publisher": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/05/axiom-math-wants-to-keep-ai-slop-out-of-mathematics/"
+   }
+  },
+  {
+   "date": "2026-11-03",
+   "headline": "Another independent proof of the Courtade–Kumar conjecture appears",
+   "summary": "Kramer and Saglam post a proof, adding to the September proofs by Google/CUHK (AI-assisted, Lean-verified) and Ky–Tran.",
+   "type": "paper",
+   "problem_ids": [],
+   "source": {
+    "title": "On the most informative Boolean function under noise (arXiv:2611.05430)",
+    "publisher": "arXiv",
+    "url": "https://arxiv.org/abs/2611.05430"
+   }
+  },
+  {
+   "date": "2026-11-01",
+   "headline": "Calegari on Tao's blog: 'Mathematics has changed. Let's act like it'",
+   "summary": "Guest post urging the field to reward problem choice and exposition, treat all work as possibly AI-assisted and record AI proofs as shared knowledge.",
+   "type": "analysis",
+   "problem_ids": [],
+   "source": {
+    "title": "Mathematics has changed. Let's act like it",
+    "publisher": "What's new (Terence Tao)",
+    "url": "https://terrytao.wordpress.com/2026/11/01/mathematics-has-changed-lets-act-like-it/"
+   }
+  },
+  {
+   "date": "2026-10-30",
+   "headline": "Independent algorithm confirms 3SUM hypothesis is false",
+   "summary": "Chan, Itakura, Ma and Yu give a different truly subquadratic 3SUM algorithm, following the Claude-found result reported by Alman and Vassilevska Williams.",
+   "type": "verification",
+   "problem_ids": [],
+   "source": {
+    "title": "3SUM Made Simpler (Without Matrix Multiplication)",
+    "publisher": "arXiv",
+    "url": "https://arxiv.org/abs/2610.42012"
+   }
+  },
+  {
+   "date": "2026-10-28",
+   "headline": "Fortnow: Exponential Time Hypothesis is 'toast'",
+   "summary": "Lance Fortnow says ETH can be assumed refuted while noting the result only speeds up k-SAT; an Impagliazzo–Paturi–Williams group is examining it.",
+   "type": "analysis",
+   "problem_ids": [
+    "exponential-time-hypothesis"
+   ],
+   "source": {
+    "title": "The Exponential Time Refutation",
+    "publisher": "Computational Complexity blog (Lance Fortnow)",
+    "url": "https://blog.computationalcomplexity.org/2026/10/the-exponential-time-refutation.html"
+   }
+  },
+  {
+   "date": "2026-10-26",
+   "headline": "OpenAI claims refutation of ETH, Kakeya in all dimensions and Yang–Mills existence",
+   "summary": "Three announcements in one day; independent working groups were set up for the ETH and Yang–Mills results.",
+   "type": "claim",
+   "problem_ids": [
+    "exponential-time-hypothesis",
+    "kakeya-local-smoothing",
+    "yang-mills"
+   ],
+   "source": {
+    "title": "OpenAI says its AI model has disproved the Exponential Time Hypothesis",
+    "publisher": "The Next Web",
+    "url": "https://thenextweb.com/news/openai-exponential-time-hypothesis-false-kakeya-yang-mills"
+   }
+  },
+  {
+   "date": "2026-10-26",
+   "headline": "Anthropic and OpenAI each claim refutation of the Exponential Time Hypothesis",
+   "summary": "Both posted sub-exponential 3-SAT algorithms with Lean formalisations on the same day. Experts including Paturi, Williams and Gowers called the claims surprising and consequential if they hold.",
+   "type": "claim",
+   "problem_ids": [
+    "exponential-time-hypothesis"
+   ],
+   "source": {
+    "title": "Exponential time hypothesis",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Exponential_time_hypothesis"
+   }
+  },
+  {
+   "date": "2026-10-26",
+   "headline": "OpenAI claims local smoothing/Kakeya, an ETH disproof and Yang–Mills existence",
+   "summary": "Three announcements: proofs for local smoothing (with Kakeya and restriction), a disproof of the Exponential Time Hypothesis under review by Impagliazzo, Paturi and Williams, and 4D gauge theory existence checked by David Gross's group. The Yang–Mills mass gap is not claimed.",
+   "type": "claim",
+   "problem_ids": [
+    "exponential-time-hypothesis",
+    "kakeya-local-smoothing",
+    "yang-mills"
+   ],
+   "source": {
+    "title": "OpenAI's triple threat: New proofs challenge math, computing and quantum physics",
+    "publisher": "Interesting Engineering",
+    "url": "https://interestingengineering.com/ai-robotics/openai-proofs-math-computing-physics"
+   }
+  },
+  {
+   "date": "2026-10-22",
+   "headline": "Inside the race behind OpenAI's Navier–Stokes claim",
+   "summary": "Scientific American reconstructs the timeline of OpenAI's agent swarm versus Buckmaster and Alpöge, and the unresolved priority dispute.",
+   "type": "analysis",
+   "problem_ids": [
+    "navier-stokes"
+   ],
+   "source": {
+    "title": "The inside story behind OpenAI's million-dollar math proof",
+    "publisher": "Scientific American",
+    "url": "https://www.scientificamerican.com/article/the-inside-story-behind-openais-million-dollar-math-proof/"
+   }
+  },
+  {
+   "date": "2026-10-12",
+   "headline": "DeepMind's AlphaProof Nexus results reported published in Science",
+   "summary": "The Lean-based agent that solved 9 of 353 open Erdős problems and 44 OEIS conjectures in May has passed peer review, according to The Decoder.",
+   "type": "verification",
+   "problem_ids": [],
+   "source": {
+    "title": "Google Deepmind's AlphaProof Nexus solved dozens of open math problems and actually got peer reviewed",
+    "publisher": "The Decoder",
+    "url": "https://the-decoder.com/google-deepminds-alphaproof-nexus-solved-dozens-of-open-math-problems-and-actually-got-peer-reviewed/"
+   }
+  }
+ ]
+}
