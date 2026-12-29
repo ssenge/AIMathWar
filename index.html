@@ -19,7 +19,10 @@
     <a href="problems.html">All problems</a>
     <a href="background.html">Background</a>
   </div>
-  <a class="nav-out" href="https://ssenge.github.io/LAIF/" target="_blank" rel="noopener">LAIF ↗</a>
+  <form class="nav-search" id="navSearch" action="problems.html" role="search" autocomplete="off">
+    <input type="search" name="q" id="navQ" placeholder="Search problems" aria-label="Search problems" aria-controls="navHits" aria-expanded="false">
+    <div class="nav-hits" id="navHits" role="listbox" aria-label="Matching problems" hidden></div>
+  </form>
 </nav>
 
 <main id="top">
@@ -161,10 +164,23 @@
       <span class="mono num">04</span>
       <h2>Our own project: LAIF</h2>
     </div>
-    <p class="lede">Low hAngIng Fruits: AI agents take open questions posed in recent research papers and try to settle them. Every result states exactly what is checked (a Lean proof, a written proof or only a claim) and is rated on the same 0–10 scale used on this page.</p>
-    <div class="btns"><a class="btn solid" href="https://ssenge.github.io/LAIF/" target="_blank" rel="noopener">Results explorer ↗</a><a class="btn" href="https://github.com/ssenge/LAIF" target="_blank" rel="noopener">LAIF on GitHub ↗</a></div>
+    <div class="laif">
+      <figure class="laif-logo"><img src="img/laif-logo.png" width="461" height="480" alt="LAIF logo: a parrot picks the low-hanging fruit of a tree, while the golden fruit at the top stays out of reach"></figure>
+      <div class="laif-body">
+        <p class="mono laif-kick"><b>L</b>ow h<i>A</i>ng<i>I</i>ng <b>F</b>ruits · autoresearch for open computational problems</p>
+        <p class="laif-lede">The big claims on this page come from labs with vast compute. LAIF asks what the rest of us can do: AI agents take questions that the research literature leaves open and try to settle them, one small result at a time.</p>
+        <ul class="laif-how">
+          <li><b>Open questions with a reference.</b> Each result cites what was known before and says what is new.</li>
+          <li><b>Checked as far as possible.</b> Every result states exactly what is checked: a Lean proof, a written proof, or only a claim.</li>
+          <li><b>Scored on the same scale as this page.</b> Most results are low-hanging fruit, and their scores say so.</li>
+        </ul>
+        <div class="laif-live" id="laifLive" hidden></div>
+        <div class="btns"><a class="btn solid" href="https://ssenge.github.io/LAIF/" target="_blank" rel="noopener">Results explorer ↗</a><a class="btn" href="https://github.com/ssenge/LAIF" target="_blank" rel="noopener">GitHub ↗</a><a class="btn" href="https://arxiv.org/abs/2612.01141" target="_blank" rel="noopener">Paper on arXiv ↗</a></div>
+      </div>
+    </div>
   </div>
 </section>
+<script src="laif.js"></script>
 </main>
 
 <div class="scrim" id="scrim" hidden></div>

@@ -18,7 +18,10 @@
     <a href="problems.html">All problems</a>
     <a href="background.html" class="on" aria-current="page">Background</a>
   </div>
-  <a class="nav-out" href="https://ssenge.github.io/LAIF/" target="_blank" rel="noopener">LAIF ↗</a>
+  <form class="nav-search" id="navSearch" action="problems.html" role="search" autocomplete="off">
+    <input type="search" name="q" id="navQ" placeholder="Search problems" aria-label="Search problems" aria-controls="navHits" aria-expanded="false">
+    <div class="nav-hits" id="navHits" role="listbox" aria-label="Matching problems" hidden></div>
+  </form>
 </nav>
 <main id="top">
 <section id="background" class="sec subhead">

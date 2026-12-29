@@ -18,7 +18,10 @@
     <a href="problems.html" class="on" aria-current="page">All problems</a>
     <a href="background.html">Background</a>
   </div>
-  <a class="nav-out" href="https://ssenge.github.io/LAIF/" target="_blank" rel="noopener">LAIF ↗</a>
+  <form class="nav-search" id="navSearch" action="problems.html" role="search" autocomplete="off">
+    <input type="search" name="q" id="navQ" placeholder="Search problems" aria-label="Search problems" aria-controls="navHits" aria-expanded="false">
+    <div class="nav-hits" id="navHits" role="listbox" aria-label="Matching problems" hidden></div>
+  </form>
 </nav>
 <main id="top">
 <section id="board" class="sec subhead">
@@ -36,8 +39,8 @@
         <select id="fLab" aria-label="Lab"></select>
         <select id="fStatus" aria-label="Status"></select>
         <select id="fSort" aria-label="Sort">
-          <option value="new">Newest first</option>
           <option value="score">Highest score first</option>
+          <option value="new">Newest first</option>
           <option value="old">Oldest problem first</option>
         </select>
         <div class="seg" role="group" aria-label="View">

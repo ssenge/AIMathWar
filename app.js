@@ -24,7 +24,7 @@
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var has = function (id) { return document.getElementById(id); };
   var PAGE = document.body.getAttribute('data-page') || 'home', STEP = 24;
-  var state = { all: [], news: [], q: '', field: '', lab: '', status: '', sort: 'new', view: 'posters', range: 'all', allNews: false, limit: STEP };
+  var state = { all: [], news: [], q: '', field: '', lab: '', status: '', sort: 'score', view: 'posters', range: 'all', allNews: false, limit: STEP };
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   // formulas are our own JSON with a few tags; everything else stays escaped
@@ -101,6 +101,34 @@
     if (box) box.insertAdjacentHTML('beforebegin', '<p class="empty">The data could not be loaded. Reload the page.</p>');
   });
   if (has('bgBody')) getJSON('data/background.json').then(renderBackground).catch(function () { has('bgBody').innerHTML = '<p class="empty">The background could not be loaded. Reload the page.</p>'; });
+
+  /* ---------- nav search ---------- */
+  function initNavSearch() {
+    var form = has('navSearch'), inp = has('navQ'), box = has('navHits');
+    if (!form) return;
+    function close() { box.hidden = true; inp.setAttribute('aria-expanded', 'false'); }
+    function show() {
+      var q = inp.value.trim();
+      if (!q || !state.all.length) { close(); return; }
+      var r = ranked(q, state.all);
+      box.innerHTML = (r.length ? r.slice(0, 6).map(function (p) {
+        return '<button type="button" role="option" data-open="' + esc(p.id) + '"><b>' + esc(p.name) + '</b><span>' + esc(lab(p)) + ' · ' + esc(p.field) + ' · score ' + p.score + '</span></button>';
+      }).join('') : '<p>No problem matches.</p>') +
+        (r.length > 6 ? '<a href="problems.html?q=' + encodeURIComponent(q) + '">All ' + r.length + ' matches →</a>' : '');
+      box.hidden = false; inp.setAttribute('aria-expanded', 'true');
+    }
+    inp.addEventListener('input', show);
+    inp.addEventListener('focus', show);
+    form.addEventListener('keydown', function (e) {
+      var items = [].slice.call(box.querySelectorAll('button, a')), i = items.indexOf(document.activeElement);
+      if (e.key === 'Escape') { close(); inp.focus(); }
+      else if (e.key === 'ArrowDown' && items.length) { e.preventDefault(); items[Math.min(i + 1, items.length - 1)].focus(); }
+      else if (e.key === 'ArrowUp' && i >= 0) { e.preventDefault(); (i ? items[i - 1] : inp).focus(); }
+    });
+    box.addEventListener('click', function (e) { if (e.target.closest('[data-open]')) { close(); inp.blur(); } });
+    document.addEventListener('click', function (e) { if (!form.contains(e.target)) close(); });
+  }
+  initNavSearch();
 
   function renderAll() {
     if (PAGE === 'home') { renderTally(); renderMillennium(); renderWall(); renderStrip(); renderNews(); renderRace(); renderExplore(); renderScoreDist(); }
@@ -265,19 +293,35 @@
     $('#fLab').innerHTML = '<option value="">All labs</option>' + Object.keys(labs).sort().map(function (l) { return '<option>' + esc(l) + '</option>'; }).join('');
     $('#fStatus').innerHTML = '<option value="">All statuses</option>' + STATUS.map(function (s) { return '<option value="' + s.id + '">' + s.label + '</option>'; }).join('');
     renderChips();
+    has('fSort').value = state.sort;
+    var q0 = new URLSearchParams(location.search).get('q');
+    if (q0) { state.q = q0.trim(); has('q').value = state.q; }
   }
   function renderChips() {
     var cnt = {}; state.all.forEach(function (p) { cnt[p.field] = (cnt[p.field] || 0) + 1; });
     $('#fieldChips').innerHTML = '<button type="button" class="chip' + (state.field ? '' : ' on') + '" data-field="">All fields<small>' + state.all.length + '</small></button>' +
       Object.keys(cnt).sort(function (a, b) { return cnt[b] - cnt[a]; }).map(function (f) { return '<button type="button" class="chip' + (state.field === f ? ' on' : '') + '" data-field="' + esc(f) + '">' + esc(f) + '<small>' + cnt[f] + '</small></button>'; }).join('');
   }
+  function haystack(p) {
+    return [p.name, (p.aka || []).join(' '), p.field, lab(p), p.posed_by, p.hook, p.statement_plain].concat(claimsOf(p).map(function (c) { return [c.system, c.humans].join(' '); })).join(' ');
+  }
+  function matcher(q) {
+    var words = q.toLowerCase().split(/\s+/).filter(Boolean).map(function (w) { return new RegExp('(^|[^a-z0-9])' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i'); });
+    return function (p) { var h = haystack(p); return words.every(function (re) { return re.test(h); }); };
+  }
+  // name or abbreviation hits come before hits in the text, then by score
+  function ranked(q, list) {
+    var words = q.toLowerCase().split(/\s+/).filter(Boolean), hit = matcher(q);
+    function title(p) { var n = (p.name + ' ' + (p.aka || []).join(' ')).toLowerCase(); return words.every(function (w) { return new RegExp('(^|[^a-z0-9])' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).test(n); }) ? 1 : 0; }
+    return list.filter(hit).sort(function (a, b) { return title(b) - title(a) || (b.score || 0) - (a.score || 0); });
+  }
   function filtered() {
-    var q = state.q.toLowerCase();
+    var hit = state.q ? matcher(state.q) : null;
     return state.all.filter(function (p) {
       if (state.field && p.field !== state.field) return false;
       if (state.lab && labsOf(p).indexOf(state.lab) < 0) return false;
       if (state.status && p.status !== state.status) return false;
-      if (q && [p.name, (p.aka || []).join(' '), p.field, lab(p), p.posed_by, p.hook, p.statement_plain].concat(claimsOf(p).map(function (c) { return [c.system, c.humans].join(' '); })).join(' ').toLowerCase().indexOf(q) < 0) return false;
+      if (hit && !hit(p)) return false;
       return true;
     }).sort(function (a, b) {
       if (state.sort === 'score') return (b.score || 0) - (a.score || 0) || byNew(a, b);
