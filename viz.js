@@ -340,6 +340,28 @@
       P.forEach(function (p) { out.push('<circle cx="' + f(p[0]) + '" cy="' + f(p[1]) + '" r="2.4" fill="currentColor"/>'); });
       return out.join('');
     },
+    /* the upper half-plane: Farey tessellation (geodesics between neighbouring fractions) and, shaded,
+       the fundamental domain of SL2(Z): |Re z| <= 1/2, |z| >= 1. Automorphic forms for GL2 live on this picture */
+    langlands: function (w, h) {
+      var out = [], base = h - 8, top = 4, S = Math.min((w - 12) / 3, (base - 6) / 1.12), cx = w / 2;
+      function X(x) { return cx + x * S; }
+      function g(a, b) { return b ? g(b, a % b) : Math.abs(a); }
+      var yA = base - S * Math.sqrt(3) / 2;
+      out.push('<path fill="currentColor" fill-opacity=".16" stroke="none" d="M' + f(X(-.5)) + ',' + top + ' L' + f(X(-.5)) + ',' + f(yA) + ' A' + f(S) + ',' + f(S) + ' 0 0 1 ' + f(X(.5)) + ',' + f(yA) + ' L' + f(X(.5)) + ',' + top + 'Z"/>');
+      var fr = [];
+      for (var q = 1; q <= 8; q++) for (var p = -2 * q; p <= 2 * q; p++) if (g(p, q) === 1 && Math.abs(p / q) <= 1.5 + 1e-9) fr.push([p, q]);
+      fr.sort(function (a, b) { return a[0] / a[1] - b[0] / b[1]; });
+      for (var i = 0; i < fr.length; i++) for (var j = i + 1; j < fr.length; j++) {
+        var a = fr[i], c = fr[j]; if (Math.abs(a[0] * c[1] - c[0] * a[1]) !== 1) continue;
+        var r = S * (c[0] / c[1] - a[0] / a[1]) / 2; if (r < 0.8) continue;
+        var m = Math.max(a[1], c[1]);
+        out.push('<path fill="none" stroke-width="' + (m <= 2 ? 1 : m <= 4 ? .6 : .4) + '" d="M' + f(X(a[0] / a[1])) + ',' + base + ' A' + f(r) + ',' + f(r) + ' 0 0 1 ' + f(X(c[0] / c[1])) + ',' + base + '"/>');
+      }
+      [-1, 0, 1].forEach(function (n) { out.push('<line stroke-width="1" x1="' + f(X(n)) + '" x2="' + f(X(n)) + '" y1="' + top + '" y2="' + base + '"/>'); });
+      out.push('<path fill="none" stroke-width="1.6" d="M' + f(X(-.5)) + ',' + top + ' L' + f(X(-.5)) + ',' + f(yA) + ' A' + f(S) + ',' + f(S) + ' 0 0 1 ' + f(X(.5)) + ',' + f(yA) + ' L' + f(X(.5)) + ',' + top + '"/>');
+      out.push('<line x1="6" x2="' + (w - 6) + '" y1="' + base + '" y2="' + base + '" stroke-width="1.2"/>');
+      return out.join('');
+    },
     /* the cusp y² = x³ and the smooth curve that resolves it */
     cusp: function (w, h) {
       var out = [], cx = w * 0.3, cy = h / 2, s = Math.min(w, h) * 0.22, up = [], dn = [];

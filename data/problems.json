@@ -1,6 +1,142 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "problems": [
+  {
+   "id": "langlands-reciprocity-gln",
+   "name": "Langlands Reciprocity for GL(n)",
+   "full_name": "Langlands reciprocity for GL(n) over number fields (with the grand Riemann hypothesis)",
+   "aka": [
+    "Langlands program",
+    "Langlands correspondence",
+    "Grand Riemann hypothesis",
+    "GRH for automorphic L-functions",
+    "Ramanujan conjecture",
+    "Selberg eigenvalue conjecture",
+    "Fontaine–Mazur",
+    "Section conjecture",
+    "p-curvature conjecture",
+    "constantterm/gln"
+   ],
+   "field": "Number theory",
+   "posed_year": 1967,
+   "posed_by": "Robert Langlands, in his letter to André Weil (January 1967)",
+   "fame": 1,
+   "prize": null,
+   "hook": "Do the symmetries of equations and the most symmetric functions speak one language? Langlands said yes in 1967.",
+   "formula": "<i>L</i>(<i>s</i>, <i>ρ</i>) = <i>L</i>(<i>s</i>, <i>π</i>)",
+   "formula_small": "<i>ρ</i> : Gal(<i>F̄</i>/<i>F</i>) → GL<sub><i>n</i></sub>(ℚ̄<sub>ℓ</sub>) ⟷ <i>π</i> on GL<sub><i>n</i></sub>(𝔸<sub><i>F</i></sub>)",
+   "viz": "langlands",
+   "viz_caption": [
+    "modular group on the half-plane",
+    "shaded: fundamental domain"
+   ],
+   "key_number": {
+    "value": "18 million lines",
+    "label": "of Lean, posted anonymously with no paper"
+   },
+   "statement_plain": "Two distant parts of mathematics are claimed to match one to one: the symmetries of solutions to polynomial equations (Galois representations) and very symmetric functions (automorphic forms), for the general linear groups GL(n) over every number field. The same library claims the grand Riemann hypothesis and the Ramanujan and Selberg conjectures for these groups.",
+   "why_it_matters": "The Langlands program is often called the grand unified theory of mathematics, and GL(n) over number fields is its central case. Before this only GL(1) (class field theory) and parts of GL(2), such as the modularity behind Fermat's Last Theorem, were known.",
+   "status": "under_review",
+   "announced": "2026-12-29",
+   "first_announced": "2026-12-29",
+   "result_type": "full_proof",
+   "ai": {
+    "org": "Anonymous",
+    "system": null,
+    "humans": null
+   },
+   "labs": [
+    "Anonymous"
+   ],
+   "contested": false,
+   "verification": "Andrew Sutherland (MIT) built commit 2e2c0bfdd88e (129,496 Lean files, 18,164,373 lines) on an isolated machine and checks the 99.7 GB export on a second one against the author's challenge file (3,858 theorems, 29 headline results, only Lean's three standard axioms allowed). As of 29 Dec 15:31 UTC: 5 of 8 checks passed (Lean's paranoid kernel, nanoda, con-leche, con-leche compare, challenge export), comparator still running, and con-ron gave no verdict because the export is larger than it can hold (it accepted the first 69% of declarations). Nothing has been rejected.",
+   "caveats": "The checks only show that the code proves the author's statements. All definitions behind them (37,779 lines on top of Mathlib) were written by the anonymous author, and nobody has yet checked that they mean what their names say; for the Riemann hypothesis, by contrast, the target was Mathlib's vetted definition. There is no paper and the sources carry almost no comments. Sutherland removed five doc-comment commands to make it build. The author is unknown: one file comment reads 'Alpöge-Anonymous-Claude' and reported code overlap with Levent Alpöge's December release fuels speculation, but nobody has claimed it.",
+   "links": {
+    "paper": null,
+    "lean": "https://github.com/constantterm/gln",
+    "repo": "https://github.com/constantterm/gln",
+    "announcement": "https://math.mit.edu/~drew/gln/"
+   },
+   "sources": [
+    {
+     "title": "Verification files for Lean proofs of Langlands reciprocity for GLn and related results",
+     "publisher": "Andrew Sutherland, MIT",
+     "date": "2026-12-29",
+     "url": "https://math.mit.edu/~drew/gln/"
+    },
+    {
+     "title": "constantterm/gln (README and Challenge.lean)",
+     "publisher": "GitHub",
+     "date": "2026-12-29",
+     "url": "https://github.com/constantterm/gln"
+    },
+    {
+     "title": "Was math's 'grand unified theory' just solved by AI?",
+     "publisher": "Scientific American",
+     "date": "2026-12-29",
+     "url": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/"
+    },
+    {
+     "title": "AI-assisted proof claims to settle part of math's grand unified theory, the Langlands program",
+     "publisher": "SiliconANGLE",
+     "date": "2026-12-29",
+     "url": "https://siliconangle.com/2026/12/29/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-theory-the-langlands-program/"
+    }
+   ],
+   "claims": [
+    {
+     "org": "Anonymous",
+     "org_full": "Unknown (anonymous GitHub account; no AI model or lab named)",
+     "system": null,
+     "humans": null,
+     "announced": "2026-12-29",
+     "status": "under_review",
+     "result_type": "full_proof",
+     "name": "Langlands reciprocity for GL(n) over number fields (with the grand Riemann hypothesis)",
+     "verification": "Andrew Sutherland (MIT) built commit 2e2c0bfdd88e (129,496 Lean files, 18,164,373 lines) on an isolated machine and checks the 99.7 GB export on a second one against the author's challenge file (3,858 theorems, 29 headline results, only Lean's three standard axioms allowed). As of 29 Dec 15:31 UTC: 5 of 8 checks passed (Lean's paranoid kernel, nanoda, con-leche, con-leche compare, challenge export), comparator still running, and con-ron gave no verdict because the export is larger than it can hold (it accepted the first 69% of declarations). Nothing has been rejected.",
+     "caveats": "The checks only show that the code proves the author's statements. All definitions behind them (37,779 lines on top of Mathlib) were written by the anonymous author, and nobody has yet checked that they mean what their names say; for the Riemann hypothesis, by contrast, the target was Mathlib's vetted definition. There is no paper and the sources carry almost no comments. Sutherland removed five doc-comment commands to make it build. The author is unknown: one file comment reads 'Alpöge-Anonymous-Claude' and reported code overlap with Levent Alpöge's December release fuels speculation, but nobody has claimed it.",
+     "links": {
+      "paper": null,
+      "lean": "https://github.com/constantterm/gln",
+      "repo": "https://github.com/constantterm/gln",
+      "announcement": "https://math.mit.edu/~drew/gln/"
+     },
+     "sources": [
+      {
+       "title": "Verification files for Lean proofs of Langlands reciprocity for GLn and related results",
+       "publisher": "Andrew Sutherland, MIT",
+       "date": "2026-12-29",
+       "url": "https://math.mit.edu/~drew/gln/"
+      },
+      {
+       "title": "constantterm/gln (README and Challenge.lean)",
+       "publisher": "GitHub",
+       "date": "2026-12-29",
+       "url": "https://github.com/constantterm/gln"
+      },
+      {
+       "title": "Was math's 'grand unified theory' just solved by AI?",
+       "publisher": "Scientific American",
+       "date": "2026-12-29",
+       "url": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/"
+      },
+      {
+       "title": "AI-assisted proof claims to settle part of math's grand unified theory, the Langlands program",
+       "publisher": "SiliconANGLE",
+       "date": "2026-12-29",
+       "url": "https://siliconangle.com/2026/12/29/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-theory-the-langlands-program/"
+      }
+     ]
+    }
+   ],
+   "why": "It would complete a dictionary between two worlds of mathematics: the hidden symmetries of equations and highly symmetric functions. Fermat's Last Theorem needed one small corner of it; this claims the whole GL(n) part, plus the Riemann hypothesis for every function in it.",
+   "millennium": {
+    "level": "part",
+    "label": "Includes a Millennium problem: Riemann"
+   },
+   "score": 10,
+   "score_note": "The central case of the Langlands program, open since 1967; it also claims the grand Riemann hypothesis, which contains the Riemann hypothesis and the extended one."
+  },
   {
    "id": "bsd-conjecture",
    "name": "Birch–Swinnerton-Dyer Conjecture",
