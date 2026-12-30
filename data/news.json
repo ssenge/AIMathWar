@@ -4,7 +4,7 @@
   {
    "date": "2026-12-29",
    "headline": "Sutherland's checks on the Langlands claim: 5 of 8 pass, nothing rejected",
-   "summary": "Lean's comparator was still running; two checkers gave no verdict because the 99.7 GB export is too large for them. The checks cannot tell whether the 37,779 lines of definitions mean what their names say.",
+   "summary": "Lean's own statement check (comparator) was still running; two checkers gave no verdict because the 99.7 GB export is too large for them.",
    "type": "verification",
    "problem_ids": [
     "langlands-reciprocity-gln"
@@ -17,8 +17,8 @@
   },
   {
    "date": "2026-12-29",
-   "headline": "Anonymous Lean library claims Langlands reciprocity for GL(n) and the grand Riemann hypothesis",
-   "summary": "The GitHub repository constantterm/gln, 18 million lines of Lean with no paper and no named author, also lists the Ramanujan and Selberg conjectures and a dozen more famous statements. Nobody has claimed it; speculation points to Levent Alpöge.",
+   "headline": "Uncommented GitHub post claims a Lean proof of Langlands reciprocity for GL(n)",
+   "summary": "The repository constantterm/gln, 18 million lines of Lean with no paper, no comments and no named author, would settle the central case of the Langlands program, the 'grand unified theory' of mathematics. It also lists the grand Riemann hypothesis and the Ramanujan and Selberg conjectures.",
    "type": "claim",
    "problem_ids": [
     "langlands-reciprocity-gln"

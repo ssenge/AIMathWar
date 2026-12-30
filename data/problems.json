@@ -34,8 +34,8 @@
     "value": "18 million lines",
     "label": "of Lean, posted anonymously with no paper"
    },
-   "statement_plain": "Two distant parts of mathematics are claimed to match one to one: the symmetries of solutions to polynomial equations (Galois representations) and very symmetric functions (automorphic forms), for the general linear groups GL(n) over every number field. The same library claims the grand Riemann hypothesis and the Ramanujan and Selberg conjectures for these groups.",
-   "why_it_matters": "The Langlands program is often called the grand unified theory of mathematics, and GL(n) over number fields is its central case. Before this only GL(1) (class field theory) and parts of GL(2), such as the modularity behind Fermat's Last Theorem, were known.",
+   "statement_plain": "An anonymous GitHub post, with no paper and almost no comments in the code, claims a Lean proof that two distant parts of mathematics match one to one: the symmetries of solutions to polynomial equations (Galois representations) and very symmetric functions (automorphic forms), for the general linear groups GL(n) over every number field. It also lists the grand Riemann hypothesis and the Ramanujan and Selberg conjectures for these groups.",
+   "why_it_matters": "In 1967 Robert Langlands proposed that number theory (equations and the symmetries of their solutions) and analysis (highly symmetric functions called automorphic forms) are two views of the same thing. The idea is often called the grand unified theory of mathematics, and GL(n) over number fields is its central case. Small pieces of it produced some of the biggest results of the last 50 years: Andrew Wiles proved a corner of the GL(2) case and with it Fermat's Last Theorem (1995), Laurent Lafforgue (2002) and Ngô Bảo Châu (2010) won Fields Medals for parts of the program, and Langlands received the Abel Prize in 2018. If the claim holds, it settles at once questions that countless papers assume: the Riemann hypothesis for all these L-functions (which contains the classical and the extended Riemann hypothesis), the Ramanujan and Selberg conjectures and, judging by the theorem names, Artin's conjecture.",
    "status": "under_review",
    "announced": "2026-12-29",
    "first_announced": "2026-12-29",
@@ -50,7 +50,7 @@
    ],
    "contested": false,
    "verification": "Andrew Sutherland (MIT) built commit 2e2c0bfdd88e (129,496 Lean files, 18,164,373 lines) on an isolated machine and checks the 99.7 GB export on a second one against the author's challenge file (3,858 theorems, 29 headline results, only Lean's three standard axioms allowed). As of 29 Dec 15:31 UTC: 5 of 8 checks passed (Lean's paranoid kernel, nanoda, con-leche, con-leche compare, challenge export), comparator still running, and con-ron gave no verdict because the export is larger than it can hold (it accepted the first 69% of declarations). Nothing has been rejected.",
-   "caveats": "The checks only show that the code proves the author's statements. All definitions behind them (37,779 lines on top of Mathlib) were written by the anonymous author, and nobody has yet checked that they mean what their names say; for the Riemann hypothesis, by contrast, the target was Mathlib's vetted definition. There is no paper and the sources carry almost no comments. Sutherland removed five doc-comment commands to make it build. The author is unknown: one file comment reads 'Alpöge-Anonymous-Claude' and reported code overlap with Levent Alpöge's December release fuels speculation, but nobody has claimed it.",
+   "caveats": "An anonymous post with no paper and no explanation, and nobody has claimed it (one file comment reads 'Alpöge-Anonymous-Claude'). The checks confirm that the code proves the author's own statements; the definitions those statements use were written by the author too.",
    "links": {
     "paper": null,
     "lean": "https://github.com/constantterm/gln",
@@ -94,7 +94,7 @@
      "result_type": "full_proof",
      "name": "Langlands reciprocity for GL(n) over number fields (with the grand Riemann hypothesis)",
      "verification": "Andrew Sutherland (MIT) built commit 2e2c0bfdd88e (129,496 Lean files, 18,164,373 lines) on an isolated machine and checks the 99.7 GB export on a second one against the author's challenge file (3,858 theorems, 29 headline results, only Lean's three standard axioms allowed). As of 29 Dec 15:31 UTC: 5 of 8 checks passed (Lean's paranoid kernel, nanoda, con-leche, con-leche compare, challenge export), comparator still running, and con-ron gave no verdict because the export is larger than it can hold (it accepted the first 69% of declarations). Nothing has been rejected.",
-     "caveats": "The checks only show that the code proves the author's statements. All definitions behind them (37,779 lines on top of Mathlib) were written by the anonymous author, and nobody has yet checked that they mean what their names say; for the Riemann hypothesis, by contrast, the target was Mathlib's vetted definition. There is no paper and the sources carry almost no comments. Sutherland removed five doc-comment commands to make it build. The author is unknown: one file comment reads 'Alpöge-Anonymous-Claude' and reported code overlap with Levent Alpöge's December release fuels speculation, but nobody has claimed it.",
+     "caveats": "An anonymous post with no paper and no explanation, and nobody has claimed it (one file comment reads 'Alpöge-Anonymous-Claude'). The checks confirm that the code proves the author's own statements; the definitions those statements use were written by the author too.",
      "links": {
       "paper": null,
       "lean": "https://github.com/constantterm/gln",
@@ -129,7 +129,7 @@
      ]
     }
    ],
-   "why": "It would complete a dictionary between two worlds of mathematics: the hidden symmetries of equations and highly symmetric functions. Fermat's Last Theorem needed one small corner of it; this claims the whole GL(n) part, plus the Riemann hypothesis for every function in it.",
+   "why": "Langlands guessed in 1967 that equations and highly symmetric functions are secretly two views of one thing: the grand unified theory of mathematics. Fermat's Last Theorem needed one small corner of it; this post claims the whole GL(n) part, plus the Riemann hypothesis for every function in it.",
    "millennium": {
     "level": "part",
     "label": "Includes a Millennium problem: Riemann"
